@@ -51,7 +51,7 @@ There's no single required AI tool or translation workflow. The [Pull Request te
 | Explore | What you'll find |
 | --- | --- |
 | **[Radio & podcasts](worksheets/translation-kit.radio.zip?raw=1)** | Talk shows, interviews, radio segments, and podcast episodes, grouped to preserve their stories. |
-| **[Music & lyrics](worksheets/translation-kit.music.zip?raw=1)** | Songs organized individually, with lyrics in playback order. |
+| **[Music & lyrics](worksheets/translation-kit.music.zip?raw=1)** | Radio songs and 30 story timelines for 17 songs. Each edit has its own worksheet in playback order. |
 | **[NPC conversations](worksheets/translation-kit.npc.zip?raw=1)** | Street conversations, phone calls, and ambient dialogue organized by scene and context. |
 | **[Police radio](worksheets/translation-kit.police_unified.zip?raw=1)** | Dispatch and officer broadcasts, grouped by audio track. |
 | **[Mile Zero: base and military radio](worksheets/translation-kit.police_unified.mile-zero.zip?raw=1)** | 209 new lines covering base announcements, tower traffic, and military communications. |
@@ -107,7 +107,7 @@ LocalizationPlus 团队目前负责简体中文和部分繁体中文，其他语
 | 类别 | 内容 |
 | --- | --- |
 | **[电台与播客](worksheets/translation-kit.radio.zip?raw=1)** | 访谈、谈话节目、电台片段和完整播客。 |
-| **[音乐与歌词](worksheets/translation-kit.music.zip?raw=1)** | 按歌曲整理的歌词与时间轴。 |
+| **[音乐与歌词](worksheets/translation-kit.music.zip?raw=1)** | 按歌曲整理的电台歌词，以及 17 首剧情歌曲的 30 条时间轴。不同剪辑版本分别列在独立工作表中。 |
 | **[NPC 对话](worksheets/translation-kit.npc.zip?raw=1)** | 街头聊天、电话、环境对白及场景信息。 |
 | **[警用无线电](worksheets/translation-kit.police_unified.zip?raw=1)** | 调度、警员播报及其他警频语音。 |
 | **[零英里基地与军方通联](worksheets/translation-kit.police_unified.mile-zero.zip?raw=1)** | 209 条新增的基地广播、塔台通联和军方语音，按语境分组。 |
