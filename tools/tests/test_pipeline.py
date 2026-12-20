@@ -133,6 +133,21 @@ class PipelineTests(unittest.TestCase):
         self.write_rows(self.cues, sample)
         self.assertIn("retirement record removed", self.cli("build_pack", *args, ok=False).stderr)
 
+    def test_source_history_allows_formatting_but_preserves_word_identity(self):
+        # Use a fixture with punctuation and separate words, then vary only
+        # presentation while retaining its accepted translation and revision.
+        self.edit_row(self.cues, 0, source_text="Hello, world!  GO now.")
+        self.start_history()
+        args = ("--out", self.temp / "dist", "--revision", "test", "--catalog-base", "HEAD")
+        self.edit_row(self.cues, 0, source_text="hello world — go now")
+        self.cli("build_pack", *args)
+        self.edit_row(self.cues, 0, source_text="Hello world go nowhere")
+        self.assertIn("without a source_rev increment",
+                      self.cli("build_pack", *args, ok=False).stderr)
+        self.edit_row(self.cues, 0, source_text="Hello world gonow")
+        self.assertIn("without a source_rev increment",
+                      self.cli("build_pack", *args, ok=False).stderr)
+
     def test_direct_canonical_edits_do_not_reapprove_stale_text(self):
         self.start_history()
         self.edit_row(self.translations, 0, text="Texto revisado.")

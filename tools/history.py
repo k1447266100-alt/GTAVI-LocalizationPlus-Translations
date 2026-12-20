@@ -1,6 +1,7 @@
 """Compare accepted data with its previous Git snapshot, without a second checkout."""
 from pathlib import PurePosixPath
 import subprocess
+import unicodedata
 
 from _common import decode_json
 
@@ -20,6 +21,20 @@ def changed(root, base, *folders):
     git(root, "rev-parse", "--verify", f"{base}^{{commit}}")
     return git(root, "diff", "--no-renames", "--name-only", "--relative", "-z",
                base, "--", *folders).strip("\0").split("\0")
+
+
+def source_tokens(text):
+    """Compare wording while ignoring case, spacing and ordinary punctuation.
+
+    Preserve token boundaries, accents and symbols; splitting/joining words is
+    not automatically a formatting-only edit.
+    """
+    text = unicodedata.normalize("NFC", text).casefold()
+    return "".join(
+        " " if char.isspace() or (
+            unicodedata.category(char).startswith("P") and char not in "#%‰‱@&*_"
+        ) else char for char in text
+    ).split()
 
 
 def check_source_history(dataset, base):
@@ -48,7 +63,8 @@ def check_source_history(dataset, base):
                 elif current["audio_id"] != old["audio_id"]:
                     raise ValueError(f"{path}: {cue_id} reused for a different audio_id")
                 elif (current["source_rev"] == old["source_rev"] and
-                      any(current[key] != old[key] for key in ("source_text", "source_language", "speaker", "context"))):
+                      (source_tokens(current["source_text"]) != source_tokens(old["source_text"]) or
+                       any(current[key] != old[key] for key in ("source_language", "speaker", "context")))):
                     raise ValueError(f"{path}: {cue_id} source changed without a source_rev increment")
 
 
