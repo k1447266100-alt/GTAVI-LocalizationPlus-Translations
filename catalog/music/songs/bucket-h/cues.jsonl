@@ -1110,14 +1110,14 @@
 {"cue_id":"music_799f510d_c0049","audio_id":"799f510d","start_ms":179480,"end_ms":180945,"source_language":"en","speaker":"","source_text":"Catch me or I go Houdini","context":"Houdini — DUA LIPA","source_rev":1}
 {"cue_id":"music_8740b9b9_c0034","audio_id":"8740b9b9","start_ms":15500,"end_ms":16400,"source_language":"en","speaker":"","source_text":"Oh, oh","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0001","audio_id":"8740b9b9","start_ms":16400,"end_ms":18200,"source_language":"en","speaker":"","source_text":"(Lekaa Beat)","context":"Holy Ghost — OMAH LAY","source_rev":1}
-{"cue_id":"music_8740b9b9_c0002","audio_id":"8740b9b9","start_ms":18280,"end_ms":19600,"source_language":"en","speaker":"","source_text":"Holy Ghost fire","context":"Holy Ghost — OMAH LAY","source_rev":2}
+{"cue_id":"music_8740b9b9_c0095","audio_id":"8740b9b9","start_ms":18280,"end_ms":19600,"source_language":"en","speaker":"","source_text":"Holy Ghost fire","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0035","audio_id":"8740b9b9","start_ms":19600,"end_ms":20900,"source_language":"en","speaker":"","source_text":"Supernatural","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0036","audio_id":"8740b9b9","start_ms":20900,"end_ms":22800,"source_language":"en","speaker":"","source_text":"Boost my confidence","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0037","audio_id":"8740b9b9","start_ms":26600,"end_ms":27800,"source_language":"en","speaker":"","source_text":"My cocaine","context":"Holy Ghost — OMAH LAY","source_rev":1}
-{"cue_id":"music_8740b9b9_c0003","audio_id":"8740b9b9","start_ms":27800,"end_ms":29300,"source_language":"en","speaker":"","source_text":"My heart desire","context":"Holy Ghost — OMAH LAY","source_rev":2}
+{"cue_id":"music_8740b9b9_c0096","audio_id":"8740b9b9","start_ms":27800,"end_ms":29300,"source_language":"en","speaker":"","source_text":"My heart desire","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0038","audio_id":"8740b9b9","start_ms":29300,"end_ms":31100,"source_language":"en","speaker":"","source_text":"Give me nothing else","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0039","audio_id":"8740b9b9","start_ms":35000,"end_ms":36400,"source_language":"en","speaker":"","source_text":"I no dey tire","context":"Holy Ghost — OMAH LAY","source_rev":1}
-{"cue_id":"music_8740b9b9_c0004","audio_id":"8740b9b9","start_ms":36400,"end_ms":38000,"source_language":"en","speaker":"","source_text":"'Cause you give me ginger","context":"Holy Ghost — OMAH LAY","source_rev":2}
+{"cue_id":"music_8740b9b9_c0097","audio_id":"8740b9b9","start_ms":36400,"end_ms":38000,"source_language":"en","speaker":"","source_text":"'Cause you give me ginger","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0040","audio_id":"8740b9b9","start_ms":38000,"end_ms":39500,"source_language":"en","speaker":"","source_text":"For the die minute","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0005","audio_id":"8740b9b9","start_ms":43700,"end_ms":45000,"source_language":"en","speaker":"","source_text":"You're my true lover","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0041","audio_id":"8740b9b9","start_ms":45400,"end_ms":46700,"source_language":"en","speaker":"","source_text":"My mami wata","context":"Holy Ghost — OMAH LAY","source_rev":1}
@@ -1145,7 +1145,7 @@
 {"cue_id":"music_8740b9b9_c0062","audio_id":"8740b9b9","start_ms":73080,"end_ms":74540,"source_language":"en","speaker":"","source_text":"Boost my confidence","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0063","audio_id":"8740b9b9","start_ms":77140,"end_ms":79200,"source_language":"en","speaker":"","source_text":"My cocaine","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0064","audio_id":"8740b9b9","start_ms":79200,"end_ms":81560,"source_language":"en","speaker":"","source_text":"My heart desire","context":"Holy Ghost — OMAH LAY","source_rev":1}
-{"cue_id":"music_8740b9b9_c0008","audio_id":"8740b9b9","start_ms":81560,"end_ms":83360,"source_language":"en","speaker":"","source_text":"Give me nothing else","context":"Holy Ghost — OMAH LAY","source_rev":2}
+{"cue_id":"music_8740b9b9_c0098","audio_id":"8740b9b9","start_ms":81560,"end_ms":83360,"source_language":"en","speaker":"","source_text":"Give me nothing else","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0065","audio_id":"8740b9b9","start_ms":85580,"end_ms":87800,"source_language":"en","speaker":"","source_text":"I no dey tire","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0066","audio_id":"8740b9b9","start_ms":87800,"end_ms":89500,"source_language":"en","speaker":"","source_text":"'Cause you give me ginger","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0067","audio_id":"8740b9b9","start_ms":89500,"end_ms":91240,"source_language":"en","speaker":"","source_text":"For the die minute","context":"Holy Ghost — OMAH LAY","source_rev":1}
@@ -1156,7 +1156,7 @@
 {"cue_id":"music_8740b9b9_c0072","audio_id":"8740b9b9","start_ms":104960,"end_ms":105940,"source_language":"en","speaker":"","source_text":"I'll stop drinking, baby","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0073","audio_id":"8740b9b9","start_ms":106800,"end_ms":108560,"source_language":"en","speaker":"","source_text":"Tequila don dey hit me for liver","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0074","audio_id":"8740b9b9","start_ms":111540,"end_ms":113020,"source_language":"en","speaker":"","source_text":"It's either indica or it's a sativa","context":"Holy Ghost — OMAH LAY","source_rev":1}
-{"cue_id":"music_8740b9b9_c0009","audio_id":"8740b9b9","start_ms":113040,"end_ms":119280,"source_language":"en","speaker":"","source_text":"Anytime that I smoke, these girls be looking like wife materials Is it this or that?","context":"Holy Ghost — OMAH LAY","source_rev":2}
+{"cue_id":"music_8740b9b9_c0099","audio_id":"8740b9b9","start_ms":113040,"end_ms":119280,"source_language":"en","speaker":"","source_text":"Anytime that I smoke, these girls be looking like wife materials Is it this or that?","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0011","audio_id":"8740b9b9","start_ms":119300,"end_ms":121420,"source_language":"en","speaker":"","source_text":"If I seek, I'll find","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0012","audio_id":"8740b9b9","start_ms":121440,"end_ms":123300,"source_language":"en","speaker":"","source_text":"How I feel inside","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0013","audio_id":"8740b9b9","start_ms":124420,"end_ms":125500,"source_language":"en","speaker":"","source_text":"I'll let you know","context":"Holy Ghost — OMAH LAY","source_rev":1}
@@ -1182,14 +1182,14 @@
 {"cue_id":"music_8740b9b9_c0090","audio_id":"8740b9b9","start_ms":150610,"end_ms":151910,"source_language":"en","speaker":"","source_text":"Get up and dance, dance","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0091","audio_id":"8740b9b9","start_ms":151910,"end_ms":152940,"source_language":"en","speaker":"","source_text":"Get up and dance","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0092","audio_id":"8740b9b9","start_ms":152940,"end_ms":154500,"source_language":"en","speaker":"","source_text":"Get up and— Holy Ghost fire","context":"Holy Ghost — OMAH LAY","source_rev":1}
-{"cue_id":"music_8740b9b9_c0024","audio_id":"8740b9b9","start_ms":154500,"end_ms":156500,"source_language":"en","speaker":"","source_text":"Supernatural","context":"Holy Ghost — OMAH LAY","source_rev":2}
-{"cue_id":"music_8740b9b9_c0025","audio_id":"8740b9b9","start_ms":158300,"end_ms":159560,"source_language":"en","speaker":"","source_text":"Boost my confidence","context":"Holy Ghost — OMAH LAY","source_rev":2}
-{"cue_id":"music_8740b9b9_c0026","audio_id":"8740b9b9","start_ms":161360,"end_ms":162200,"source_language":"en","speaker":"","source_text":"My cocaine","context":"Holy Ghost — OMAH LAY","source_rev":2}
+{"cue_id":"music_8740b9b9_c0100","audio_id":"8740b9b9","start_ms":154500,"end_ms":156500,"source_language":"en","speaker":"","source_text":"Supernatural","context":"Holy Ghost — OMAH LAY","source_rev":1}
+{"cue_id":"music_8740b9b9_c0101","audio_id":"8740b9b9","start_ms":158300,"end_ms":159560,"source_language":"en","speaker":"","source_text":"Boost my confidence","context":"Holy Ghost — OMAH LAY","source_rev":1}
+{"cue_id":"music_8740b9b9_c0102","audio_id":"8740b9b9","start_ms":161360,"end_ms":162200,"source_language":"en","speaker":"","source_text":"My cocaine","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0027","audio_id":"8740b9b9","start_ms":164000,"end_ms":164740,"source_language":"en","speaker":"","source_text":"My heart desire","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0093","audio_id":"8740b9b9","start_ms":166240,"end_ms":167680,"source_language":"en","speaker":"","source_text":"Give me nothing else","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0028","audio_id":"8740b9b9","start_ms":170000,"end_ms":172000,"source_language":"en","speaker":"","source_text":"I no dey tire","context":"Holy Ghost — OMAH LAY","source_rev":1}
-{"cue_id":"music_8740b9b9_c0029","audio_id":"8740b9b9","start_ms":172020,"end_ms":173380,"source_language":"en","speaker":"","source_text":"'Cause you give me ginger","context":"Holy Ghost — OMAH LAY","source_rev":2}
-{"cue_id":"music_8740b9b9_c0030","audio_id":"8740b9b9","start_ms":173840,"end_ms":175120,"source_language":"en","speaker":"","source_text":"For the die minute","context":"Holy Ghost — OMAH LAY","source_rev":2}
+{"cue_id":"music_8740b9b9_c0103","audio_id":"8740b9b9","start_ms":172020,"end_ms":173380,"source_language":"en","speaker":"","source_text":"'Cause you give me ginger","context":"Holy Ghost — OMAH LAY","source_rev":1}
+{"cue_id":"music_8740b9b9_c0104","audio_id":"8740b9b9","start_ms":173840,"end_ms":175120,"source_language":"en","speaker":"","source_text":"For the die minute","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0032","audio_id":"8740b9b9","start_ms":178440,"end_ms":180200,"source_language":"en","speaker":"","source_text":"You're my true lover","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0094","audio_id":"8740b9b9","start_ms":180220,"end_ms":181300,"source_language":"en","speaker":"","source_text":"My mami water","context":"Holy Ghost — OMAH LAY","source_rev":1}
 {"cue_id":"music_8740b9b9_c0033","audio_id":"8740b9b9","start_ms":182640,"end_ms":184080,"source_language":"en","speaker":"","source_text":"Give me happiness","context":"Holy Ghost — OMAH LAY","source_rev":1}

@@ -544,7 +544,7 @@
 {"cue_id":"music_396d1150_c0007","source_rev":1,"text":"敬重這枚徽章","status":"approved"}
 {"cue_id":"music_396d1150_c0008","source_rev":1,"text":"這是他浴血贏來的","status":"approved"}
 {"cue_id":"music_396d1150_c0044","source_rev":1,"text":"畏懼這把槍","status":"approved"}
-{"cue_id":"music_396d1150_c0009","source_rev":2,"text":"你可能被判死刑，因爲","status":"approved"}
+{"cue_id":"music_396d1150_c0084","source_rev":1,"text":"你可能被判死刑，因爲","status":"approved"}
 {"cue_id":"music_396d1150_c0045","source_rev":1,"text":"你再也不敢他媽的亂來了","status":"approved"}
 {"cue_id":"music_396d1150_c0011","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0046","source_rev":1,"text":"富人窮人，都由我審判","status":"approved"}
@@ -558,13 +558,13 @@
 {"cue_id":"music_396d1150_c0051","source_rev":1,"text":"無政府與混亂中，鮮血染紅大地","status":"approved"}
 {"cue_id":"music_396d1150_c0052","source_rev":1,"text":"但若交給德雷德，這一切都會改變","status":"approved"}
 {"cue_id":"music_396d1150_c0017","source_rev":1,"text":"他對法律奉若神明","status":"approved"}
-{"cue_id":"music_396d1150_c0018","source_rev":2,"text":"犯下任何罪行都是罪孽。","status":"approved"}
+{"cue_id":"music_396d1150_c0085","source_rev":1,"text":"犯下任何罪行都是罪孽。","status":"approved"}
 {"cue_id":"music_396d1150_c0053","source_rev":1,"text":"他以法律賦予的力量維護和平","status":"approved"}
 {"cue_id":"music_396d1150_c0019","source_rev":1,"text":"身兼法官、陪審團與行刑者","status":"approved"}
 {"cue_id":"music_396d1150_c0054","source_rev":1,"text":"敬重這枚徽章","status":"approved"}
 {"cue_id":"music_396d1150_c0020","source_rev":1,"text":"這是他浴血贏來的","status":"approved"}
 {"cue_id":"music_396d1150_c0055","source_rev":1,"text":"畏懼這把槍","status":"approved"}
-{"cue_id":"music_396d1150_c0021","source_rev":2,"text":"你可能被判死刑，因爲","status":"approved"}
+{"cue_id":"music_396d1150_c0086","source_rev":1,"text":"你可能被判死刑，因爲","status":"approved"}
 {"cue_id":"music_396d1150_c0056","source_rev":1,"text":"你再也不敢他媽的亂來了","status":"approved"}
 {"cue_id":"music_396d1150_c0057","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0058","source_rev":1,"text":"富人窮人，都由我審判","status":"approved"}
@@ -575,8 +575,8 @@
 {"cue_id":"music_396d1150_c0063","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0064","source_rev":1,"text":"犯罪，是終極罪惡","status":"approved"}
 {"cue_id":"music_396d1150_c0065","source_rev":1,"text":"等你被他押進 I.S.O. 牢房","status":"approved"}
-{"cue_id":"music_396d1150_c0023","source_rev":2,"text":"法律就是他的信仰","status":"approved"}
-{"cue_id":"music_396d1150_c0025","source_rev":2,"text":"犯罪是他唯一的敵人，他就要爲此開戰。","status":"approved"}
+{"cue_id":"music_396d1150_c0087","source_rev":1,"text":"法律就是他的信仰","status":"approved"}
+{"cue_id":"music_396d1150_c0088","source_rev":1,"text":"犯罪是他唯一的敵人，他就要爲此開戰。","status":"approved"}
 {"cue_id":"music_396d1150_c0066","source_rev":1,"text":"犯罪，是終極罪惡","status":"approved"}
 {"cue_id":"music_396d1150_c0067","source_rev":1,"text":"等他把你押走，I.S.O. 隔離艙早已備好","status":"approved"}
 {"cue_id":"music_396d1150_c0068","source_rev":1,"text":"那就是他所捍衛的。","status":"approved"}
@@ -584,7 +584,7 @@
 {"cue_id":"music_396d1150_c0070","source_rev":1,"text":"敬重這枚徽章","status":"approved"}
 {"cue_id":"music_396d1150_c0071","source_rev":1,"text":"這是他浴血贏來的","status":"approved"}
 {"cue_id":"music_396d1150_c0026","source_rev":1,"text":"畏懼這把槍","status":"approved"}
-{"cue_id":"music_396d1150_c0027","source_rev":2,"text":"你可能被判死刑，因爲","status":"approved"}
+{"cue_id":"music_396d1150_c0089","source_rev":1,"text":"你可能被判死刑，因爲","status":"approved"}
 {"cue_id":"music_396d1150_c0072","source_rev":1,"text":"你再也不敢他媽的亂來了","status":"approved"}
 {"cue_id":"music_396d1150_c0073","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0074","source_rev":1,"text":"富人窮人，都由我審判","status":"approved"}
@@ -930,16 +930,16 @@
 {"cue_id":"music_7d7d3934_c0009","source_rev":1,"text":"我正有興致","status":"approved"}
 {"cue_id":"music_7d7d3934_c0010","source_rev":1,"text":"我能讓你起舞","status":"approved"}
 {"cue_id":"music_7d7d3934_c0022","source_rev":1,"text":"唱起來","status":"approved"}
-{"cue_id":"music_7d7d3934_c0011","source_rev":2,"text":"讓你起舞","status":"approved"}
+{"cue_id":"music_7d7d3934_c0043","source_rev":1,"text":"讓你起舞","status":"approved"}
 {"cue_id":"music_7d7d3934_c0012","source_rev":1,"text":"我能讓你歌唱","status":"approved"}
 {"cue_id":"music_7d7d3934_c0023","source_rev":1,"text":"只要你願意","status":"approved"}
 {"cue_id":"music_7d7d3934_c0013","source_rev":1,"text":"噢 我能讓你起舞","status":"approved"}
-{"cue_id":"music_7d7d3934_c0014","source_rev":2,"text":"讓你歌唱","status":"approved"}
-{"cue_id":"music_7d7d3934_c0016","source_rev":2,"text":"讓你起舞","status":"approved"}
-{"cue_id":"music_7d7d3934_c0017","source_rev":2,"text":"讓你歌唱","status":"approved"}
-{"cue_id":"music_7d7d3934_c0018","source_rev":2,"text":"只要你願意","status":"approved"}
-{"cue_id":"music_7d7d3934_c0019","source_rev":2,"text":"噢 我能讓你起舞","status":"approved"}
-{"cue_id":"music_7d7d3934_c0020","source_rev":2,"text":"讓你歌唱","status":"approved"}
+{"cue_id":"music_7d7d3934_c0044","source_rev":1,"text":"讓你歌唱","status":"approved"}
+{"cue_id":"music_7d7d3934_c0045","source_rev":1,"text":"讓你起舞","status":"approved"}
+{"cue_id":"music_7d7d3934_c0046","source_rev":1,"text":"讓你歌唱","status":"approved"}
+{"cue_id":"music_7d7d3934_c0047","source_rev":1,"text":"只要你願意","status":"approved"}
+{"cue_id":"music_7d7d3934_c0048","source_rev":1,"text":"噢 我能讓你起舞","status":"approved"}
+{"cue_id":"music_7d7d3934_c0049","source_rev":1,"text":"讓你歌唱","status":"approved"}
 {"cue_id":"music_7d7d3934_c0024","source_rev":1,"text":"讓你起舞","status":"approved"}
 {"cue_id":"music_7d7d3934_c0025","source_rev":1,"text":"讓你歌唱","status":"approved"}
 {"cue_id":"music_7d7d3934_c0026","source_rev":1,"text":"只要你願意","status":"approved"}
@@ -1339,49 +1339,49 @@
 {"cue_id":"music_cdc7d69f_c0031","source_rev":1,"text":"哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0062","source_rev":1,"text":"我只是個（好吧，你們這些怪胎，來吧）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0001","source_rev":1,"text":"我不過是個(獻給Lady T)癡情種","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0004","source_rev":2,"text":"我只是個","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0006","source_rev":2,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，寶貝）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0008","source_rev":2,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲你的愛着迷，寶貝）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0009","source_rev":2,"text":"嗯，你是個漂亮性感的小姐","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0103","source_rev":1,"text":"我只是個","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0104","source_rev":1,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，寶貝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0105","source_rev":1,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲你的愛着迷，寶貝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0106","source_rev":1,"text":"嗯，你是個漂亮性感的小姐","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0010","source_rev":1,"text":"你喜歡甜到發膩的糖果","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0011","source_rev":2,"text":"你是個優雅的小姐，手段高明","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0014","source_rev":2,"text":"你知道所有最好的餐廳，嗯哼","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0107","source_rev":1,"text":"你是個優雅的小姐，手段高明","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0108","source_rev":1,"text":"你知道所有最好的餐廳，嗯哼","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0015","source_rev":1,"text":"寶貝 你也是個溫潤的可人兒","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0016","source_rev":1,"text":"稀有得像陳年佳釀","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0018","source_rev":2,"text":"我會帶你去任何適合你時間與空間的地方","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0109","source_rev":1,"text":"我會帶你去任何適合你時間與空間的地方","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0019","source_rev":1,"text":"所以選擇與你相守 嗯哼","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0020","source_rev":2,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，寶貝）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0025","source_rev":2,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲你的愛着迷，寶貝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0110","source_rev":1,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，寶貝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0111","source_rev":1,"text":"我只是個爲你的愛着迷的傻瓜，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲你的愛着迷，寶貝）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0063","source_rev":1,"text":"嘟—嘟，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0030","source_rev":2,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0112","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0064","source_rev":1,"text":"嘟-嘟-嘟-嘟-哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0065","source_rev":1,"text":"嘟—嘟，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟—哇—哇）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0031","source_rev":2,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0113","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0066","source_rev":1,"text":"嘟-嘟-嘟-嘟-哇","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0032","source_rev":2,"text":"有時你對我生氣 寶貝","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0034","source_rev":2,"text":"而你不想再看到我的臉","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0035","source_rev":2,"text":"日子也許艱難，但我知道總有足夠","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0037","source_rev":2,"text":"當我的愛墜落，仍有足夠的瘋狂愛意，寶貝，嘟哇哇，“別那樣做，別那樣做”，那就是","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0040","source_rev":2,"text":"我過去常說的話","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0041","source_rev":2,"text":"當我生氣不想被你觸碰時（嗯哼）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0043","source_rev":2,"text":"但我怎能","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0044","source_rev":2,"text":"當你吻我時我怎能抗拒","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0114","source_rev":1,"text":"有時你對我生氣 寶貝","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0115","source_rev":1,"text":"而你不想再看到我的臉","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0116","source_rev":1,"text":"日子也許艱難，但我知道總有足夠","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0117","source_rev":1,"text":"當我的愛墜落，仍有足夠的瘋狂愛意，寶貝，嘟哇哇，“別那樣做，別那樣做”，那就是","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0118","source_rev":1,"text":"我過去常說的話","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0119","source_rev":1,"text":"當我生氣不想被你觸碰時（嗯哼）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0120","source_rev":1,"text":"但我怎能","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0121","source_rev":1,"text":"當你吻我時我怎能抗拒","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0067","source_rev":1,"text":"又一次陷了進去，","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0068","source_rev":1,"text":"我甘願讓你贏，嗯哼","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0045","source_rev":1,"text":"你是個甜蜜的性感尤物","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0046","source_rev":1,"text":"讓我的心爲你歌唱","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0047","source_rev":2,"text":"這世上沒有什麼","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0048","source_rev":2,"text":"我不會去做（是啊，好吧）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0049","source_rev":2,"text":"我只是個爲你的愛着迷的傻瓜（我也是個傻瓜，寶貝），爲愛着迷","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0122","source_rev":1,"text":"這世上沒有什麼","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0123","source_rev":1,"text":"我不會去做（是啊，好吧）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0124","source_rev":1,"text":"我只是個爲你的愛着迷的傻瓜（我也是個傻瓜，寶貝），爲愛着迷","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0069","source_rev":1,"text":"我不過是個癡迷你愛的傻瓜","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0070","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0071","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0051","source_rev":2,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0125","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0072","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟—嘟）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0073","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0074","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0052","source_rev":1,"text":"我不過是個癡迷你愛的傻瓜","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0053","source_rev":2,"text":"我不過是個癡迷你愛的傻瓜","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0126","source_rev":1,"text":"我不過是個癡迷你愛的傻瓜","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0054","source_rev":1,"text":"我是個爲愛癡狂的傻瓜","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0075","source_rev":1,"text":"爲了你的愛，爲了你的愛","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0076","source_rev":1,"text":"(我不過是個爲愛癡狂的傻瓜","status":"approved"}
@@ -1392,8 +1392,8 @@
 {"cue_id":"music_d2c9bbfb_c0081","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0055","source_rev":1,"text":"你是個甜蜜的性感尤物","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0056","source_rev":1,"text":"讓我的心爲你歌唱","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0057","source_rev":2,"text":"這世上沒有什麼","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0058","source_rev":2,"text":"我不會做","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0127","source_rev":1,"text":"這世上沒有什麼","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0128","source_rev":1,"text":"我不會做","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0082","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0083","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0059","source_rev":1,"text":"我不過是個癡迷你愛的傻瓜","status":"approved"}
@@ -1405,7 +1405,7 @@
 {"cue_id":"music_d2c9bbfb_c0089","source_rev":1,"text":"嘟-嘟-嘟-嘟-哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0090","source_rev":1,"text":"嘟—嘟—嘟—哇—哇（嘟—嘟—嘟—哇）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0091","source_rev":1,"text":"我只是個爲愛着迷的傻瓜，爲你的愛，爲你的愛","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0060","source_rev":2,"text":"我只是個爲愛着迷的傻瓜，爲愛着迷，爲愛着迷","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0129","source_rev":1,"text":"我只是個爲愛着迷的傻瓜，爲愛着迷，爲愛着迷","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0092","source_rev":1,"text":"我只是個爲愛着迷的傻瓜，爲愛着迷，爲愛着迷","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0093","source_rev":1,"text":"嘟—嘟—嘟—哇—哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0094","source_rev":1,"text":"嘟—嘟—嘟—哇—哇","status":"approved"}
@@ -1416,7 +1416,7 @@
 {"cue_id":"music_d2c9bbfb_c0099","source_rev":1,"text":"爲愛着迷，爲愛着迷，爲愛着迷，爲愛着迷（我只是個傻瓜）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0100","source_rev":1,"text":"我不過是個(獻給Lady T)癡情種","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0101","source_rev":1,"text":"爲愛着迷，爲愛着迷，爲愛着迷，爲愛着迷","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0061","source_rev":2,"text":"我不過是個(獻給Lady T)癡情種","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0130","source_rev":1,"text":"我不過是個(獻給Lady T)癡情種","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0102","source_rev":1,"text":"爲愛着迷，爲愛着迷，爲愛着迷，爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，寶貝）（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，寶貝）","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0001","source_rev":1,"text":"今夜我感受到它正隨空氣降臨","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0002","source_rev":1,"text":"哦 主啊","status":"approved"}

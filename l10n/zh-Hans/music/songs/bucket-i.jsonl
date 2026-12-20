@@ -544,7 +544,7 @@
 {"cue_id":"music_396d1150_c0007","source_rev":1,"text":"敬重这枚徽章","status":"approved"}
 {"cue_id":"music_396d1150_c0008","source_rev":1,"text":"这是他浴血赢来的","status":"approved"}
 {"cue_id":"music_396d1150_c0044","source_rev":1,"text":"畏惧这把枪","status":"approved"}
-{"cue_id":"music_396d1150_c0009","source_rev":2,"text":"你可能被判死刑，因为","status":"approved"}
+{"cue_id":"music_396d1150_c0084","source_rev":1,"text":"你可能被判死刑，因为","status":"approved"}
 {"cue_id":"music_396d1150_c0045","source_rev":1,"text":"你再也不敢他妈的乱来了","status":"approved"}
 {"cue_id":"music_396d1150_c0011","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0046","source_rev":1,"text":"富人穷人，都由我审判","status":"approved"}
@@ -558,13 +558,13 @@
 {"cue_id":"music_396d1150_c0051","source_rev":1,"text":"无政府与混乱中，鲜血染红大地","status":"approved"}
 {"cue_id":"music_396d1150_c0052","source_rev":1,"text":"但若交给德雷德，这一切都会改变","status":"approved"}
 {"cue_id":"music_396d1150_c0017","source_rev":1,"text":"他对法律奉若神明","status":"approved"}
-{"cue_id":"music_396d1150_c0018","source_rev":2,"text":"犯下任何罪行都是罪孽。","status":"approved"}
+{"cue_id":"music_396d1150_c0085","source_rev":1,"text":"犯下任何罪行都是罪孽。","status":"approved"}
 {"cue_id":"music_396d1150_c0053","source_rev":1,"text":"他以法律赋予的力量维护和平","status":"approved"}
 {"cue_id":"music_396d1150_c0019","source_rev":1,"text":"身兼法官、陪审团与行刑者","status":"approved"}
 {"cue_id":"music_396d1150_c0054","source_rev":1,"text":"敬重这枚徽章","status":"approved"}
 {"cue_id":"music_396d1150_c0020","source_rev":1,"text":"这是他浴血赢来的","status":"approved"}
 {"cue_id":"music_396d1150_c0055","source_rev":1,"text":"畏惧这把枪","status":"approved"}
-{"cue_id":"music_396d1150_c0021","source_rev":2,"text":"你可能被判死刑，因为","status":"approved"}
+{"cue_id":"music_396d1150_c0086","source_rev":1,"text":"你可能被判死刑，因为","status":"approved"}
 {"cue_id":"music_396d1150_c0056","source_rev":1,"text":"你再也不敢他妈的乱来了","status":"approved"}
 {"cue_id":"music_396d1150_c0057","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0058","source_rev":1,"text":"富人穷人，都由我审判","status":"approved"}
@@ -575,8 +575,8 @@
 {"cue_id":"music_396d1150_c0063","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0064","source_rev":1,"text":"犯罪，是终极罪恶","status":"approved"}
 {"cue_id":"music_396d1150_c0065","source_rev":1,"text":"等你被他押进 I.S.O. 牢房","status":"approved"}
-{"cue_id":"music_396d1150_c0023","source_rev":2,"text":"法律就是他的信仰","status":"approved"}
-{"cue_id":"music_396d1150_c0025","source_rev":2,"text":"犯罪是他唯一的敌人，他就要为此开战。","status":"approved"}
+{"cue_id":"music_396d1150_c0087","source_rev":1,"text":"法律就是他的信仰","status":"approved"}
+{"cue_id":"music_396d1150_c0088","source_rev":1,"text":"犯罪是他唯一的敌人，他就要为此开战。","status":"approved"}
 {"cue_id":"music_396d1150_c0066","source_rev":1,"text":"犯罪，是终极罪恶","status":"approved"}
 {"cue_id":"music_396d1150_c0067","source_rev":1,"text":"等他把你押走，I.S.O. 隔离舱早已备好","status":"approved"}
 {"cue_id":"music_396d1150_c0068","source_rev":1,"text":"那就是他所捍卫的。","status":"approved"}
@@ -584,7 +584,7 @@
 {"cue_id":"music_396d1150_c0070","source_rev":1,"text":"敬重这枚徽章","status":"approved"}
 {"cue_id":"music_396d1150_c0071","source_rev":1,"text":"这是他浴血赢来的","status":"approved"}
 {"cue_id":"music_396d1150_c0026","source_rev":1,"text":"畏惧这把枪","status":"approved"}
-{"cue_id":"music_396d1150_c0027","source_rev":2,"text":"你可能被判死刑，因为","status":"approved"}
+{"cue_id":"music_396d1150_c0089","source_rev":1,"text":"你可能被判死刑，因为","status":"approved"}
 {"cue_id":"music_396d1150_c0072","source_rev":1,"text":"你再也不敢他妈的乱来了","status":"approved"}
 {"cue_id":"music_396d1150_c0073","source_rev":1,"text":"（我即是法律）","status":"approved"}
 {"cue_id":"music_396d1150_c0074","source_rev":1,"text":"富人穷人，都由我审判","status":"approved"}
@@ -930,16 +930,16 @@
 {"cue_id":"music_7d7d3934_c0009","source_rev":1,"text":"我正有兴致","status":"approved"}
 {"cue_id":"music_7d7d3934_c0010","source_rev":1,"text":"我能让你起舞","status":"approved"}
 {"cue_id":"music_7d7d3934_c0022","source_rev":1,"text":"唱起来","status":"approved"}
-{"cue_id":"music_7d7d3934_c0011","source_rev":2,"text":"让你起舞","status":"approved"}
+{"cue_id":"music_7d7d3934_c0043","source_rev":1,"text":"让你起舞","status":"approved"}
 {"cue_id":"music_7d7d3934_c0012","source_rev":1,"text":"我能让你歌唱","status":"approved"}
 {"cue_id":"music_7d7d3934_c0023","source_rev":1,"text":"只要你愿意","status":"approved"}
 {"cue_id":"music_7d7d3934_c0013","source_rev":1,"text":"噢 我能让你起舞","status":"approved"}
-{"cue_id":"music_7d7d3934_c0014","source_rev":2,"text":"让你歌唱","status":"approved"}
-{"cue_id":"music_7d7d3934_c0016","source_rev":2,"text":"让你起舞","status":"approved"}
-{"cue_id":"music_7d7d3934_c0017","source_rev":2,"text":"让你歌唱","status":"approved"}
-{"cue_id":"music_7d7d3934_c0018","source_rev":2,"text":"只要你愿意","status":"approved"}
-{"cue_id":"music_7d7d3934_c0019","source_rev":2,"text":"噢 我能让你起舞","status":"approved"}
-{"cue_id":"music_7d7d3934_c0020","source_rev":2,"text":"让你歌唱","status":"approved"}
+{"cue_id":"music_7d7d3934_c0044","source_rev":1,"text":"让你歌唱","status":"approved"}
+{"cue_id":"music_7d7d3934_c0045","source_rev":1,"text":"让你起舞","status":"approved"}
+{"cue_id":"music_7d7d3934_c0046","source_rev":1,"text":"让你歌唱","status":"approved"}
+{"cue_id":"music_7d7d3934_c0047","source_rev":1,"text":"只要你愿意","status":"approved"}
+{"cue_id":"music_7d7d3934_c0048","source_rev":1,"text":"噢 我能让你起舞","status":"approved"}
+{"cue_id":"music_7d7d3934_c0049","source_rev":1,"text":"让你歌唱","status":"approved"}
 {"cue_id":"music_7d7d3934_c0024","source_rev":1,"text":"让你起舞","status":"approved"}
 {"cue_id":"music_7d7d3934_c0025","source_rev":1,"text":"让你歌唱","status":"approved"}
 {"cue_id":"music_7d7d3934_c0026","source_rev":1,"text":"只要你愿意","status":"approved"}
@@ -1339,49 +1339,49 @@
 {"cue_id":"music_cdc7d69f_c0031","source_rev":1,"text":"哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0062","source_rev":1,"text":"我只是个（好吧，你们这些怪胎，来吧）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0001","source_rev":1,"text":"我不过是个(献给Lady T)痴情种","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0004","source_rev":2,"text":"我只是个","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0006","source_rev":2,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为爱着迷，宝贝）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0008","source_rev":2,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为你的爱着迷，宝贝）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0009","source_rev":2,"text":"嗯，你是个漂亮性感的小姐","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0103","source_rev":1,"text":"我只是个","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0104","source_rev":1,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为爱着迷，宝贝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0105","source_rev":1,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为你的爱着迷，宝贝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0106","source_rev":1,"text":"嗯，你是个漂亮性感的小姐","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0010","source_rev":1,"text":"你喜欢甜到发腻的糖果","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0011","source_rev":2,"text":"你是个优雅的小姐，手段高明","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0014","source_rev":2,"text":"你知道所有最好的餐厅，嗯哼","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0107","source_rev":1,"text":"你是个优雅的小姐，手段高明","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0108","source_rev":1,"text":"你知道所有最好的餐厅，嗯哼","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0015","source_rev":1,"text":"宝贝 你也是个温润的可人儿","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0016","source_rev":1,"text":"稀有得像陈年佳酿","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0018","source_rev":2,"text":"我会带你去任何适合你时间与空间的地方","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0109","source_rev":1,"text":"我会带你去任何适合你时间与空间的地方","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0019","source_rev":1,"text":"所以选择与你相守 嗯哼","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0020","source_rev":2,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为爱着迷，宝贝）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0025","source_rev":2,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为你的爱着迷，宝贝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0110","source_rev":1,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为爱着迷，宝贝）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0111","source_rev":1,"text":"我只是个为你的爱着迷的傻瓜，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为你的爱着迷，宝贝）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0063","source_rev":1,"text":"嘟—嘟，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0030","source_rev":2,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0112","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0064","source_rev":1,"text":"嘟-嘟-嘟-嘟-哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0065","source_rev":1,"text":"嘟—嘟，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟—哇—哇）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0031","source_rev":2,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0113","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0066","source_rev":1,"text":"嘟-嘟-嘟-嘟-哇","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0032","source_rev":2,"text":"有时你对我生气 宝贝","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0034","source_rev":2,"text":"而你不想再看到我的脸","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0035","source_rev":2,"text":"日子也许艰难，但我知道总有足够","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0037","source_rev":2,"text":"当我的爱坠落，仍有足够的疯狂爱意，宝贝，嘟哇哇，“别那样做，别那样做”，那就是","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0040","source_rev":2,"text":"我过去常说的话","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0041","source_rev":2,"text":"当我生气不想被你触碰时（嗯哼）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0043","source_rev":2,"text":"但我怎能","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0044","source_rev":2,"text":"当你吻我时我怎能抗拒","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0114","source_rev":1,"text":"有时你对我生气 宝贝","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0115","source_rev":1,"text":"而你不想再看到我的脸","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0116","source_rev":1,"text":"日子也许艰难，但我知道总有足够","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0117","source_rev":1,"text":"当我的爱坠落，仍有足够的疯狂爱意，宝贝，嘟哇哇，“别那样做，别那样做”，那就是","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0118","source_rev":1,"text":"我过去常说的话","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0119","source_rev":1,"text":"当我生气不想被你触碰时（嗯哼）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0120","source_rev":1,"text":"但我怎能","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0121","source_rev":1,"text":"当你吻我时我怎能抗拒","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0067","source_rev":1,"text":"又一次陷了进去，","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0068","source_rev":1,"text":"我甘愿让你赢，嗯哼","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0045","source_rev":1,"text":"你是个甜蜜的性感尤物","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0046","source_rev":1,"text":"让我的心为你歌唱","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0047","source_rev":2,"text":"这世上没有什么","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0048","source_rev":2,"text":"我不会去做（是啊，好吧）","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0049","source_rev":2,"text":"我只是个为你的爱着迷的傻瓜（我也是个傻瓜，宝贝），为爱着迷","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0122","source_rev":1,"text":"这世上没有什么","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0123","source_rev":1,"text":"我不会去做（是啊，好吧）","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0124","source_rev":1,"text":"我只是个为你的爱着迷的傻瓜（我也是个傻瓜，宝贝），为爱着迷","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0069","source_rev":1,"text":"我不过是个痴迷你爱的傻瓜","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0070","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0071","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0051","source_rev":2,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0125","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0072","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟（嘟—嘟—嘟—嘟）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0073","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0074","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0052","source_rev":1,"text":"我不过是个痴迷你爱的傻瓜","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0053","source_rev":2,"text":"我不过是个痴迷你爱的傻瓜","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0126","source_rev":1,"text":"我不过是个痴迷你爱的傻瓜","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0054","source_rev":1,"text":"我是个为爱痴狂的傻瓜","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0075","source_rev":1,"text":"为了你的爱，为了你的爱","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0076","source_rev":1,"text":"(我不过是个为爱痴狂的傻瓜","status":"approved"}
@@ -1392,8 +1392,8 @@
 {"cue_id":"music_d2c9bbfb_c0081","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0055","source_rev":1,"text":"你是个甜蜜的性感尤物","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0056","source_rev":1,"text":"让我的心为你歌唱","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0057","source_rev":2,"text":"这世上没有什么","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0058","source_rev":2,"text":"我不会做","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0127","source_rev":1,"text":"这世上没有什么","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0128","source_rev":1,"text":"我不会做","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0082","source_rev":1,"text":"嘟哇，嘟—嘟—嘟—嘟—嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0083","source_rev":1,"text":"嘟-嘟-嘟-嘟-嘟","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0059","source_rev":1,"text":"我不过是个痴迷你爱的傻瓜","status":"approved"}
@@ -1405,7 +1405,7 @@
 {"cue_id":"music_d2c9bbfb_c0089","source_rev":1,"text":"嘟-嘟-嘟-嘟-哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0090","source_rev":1,"text":"嘟—嘟—嘟—哇—哇（嘟—嘟—嘟—哇）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0091","source_rev":1,"text":"我只是个为爱着迷的傻瓜，为你的爱，为你的爱","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0060","source_rev":2,"text":"我只是个为爱着迷的傻瓜，为爱着迷，为爱着迷","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0129","source_rev":1,"text":"我只是个为爱着迷的傻瓜，为爱着迷，为爱着迷","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0092","source_rev":1,"text":"我只是个为爱着迷的傻瓜，为爱着迷，为爱着迷","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0093","source_rev":1,"text":"嘟—嘟—嘟—哇—哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0094","source_rev":1,"text":"嘟—嘟—嘟—哇—哇","status":"approved"}
@@ -1416,7 +1416,7 @@
 {"cue_id":"music_d2c9bbfb_c0099","source_rev":1,"text":"为爱着迷，为爱着迷，为爱着迷，为爱着迷（我只是个傻瓜）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0100","source_rev":1,"text":"我不过是个(献给Lady T)痴情种","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0101","source_rev":1,"text":"为爱着迷，为爱着迷，为爱着迷，为爱着迷","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0061","source_rev":2,"text":"我不过是个(献给Lady T)痴情种","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0130","source_rev":1,"text":"我不过是个(献给Lady T)痴情种","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0102","source_rev":1,"text":"为爱着迷，为爱着迷，为爱着迷，为爱着迷（我只是个为你的爱着迷的傻瓜，为爱着迷，为爱着迷，宝贝）（我只是个为你的爱着迷的傻瓜，为爱着迷，为爱着迷，宝贝）","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0001","source_rev":1,"text":"今夜我感受到它正随空气降临","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0002","source_rev":1,"text":"哦 主啊","status":"approved"}
