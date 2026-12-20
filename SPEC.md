@@ -27,9 +27,9 @@ Any breaking change requires bumping `schema_version` and updating the pack buil
 1. **`cue_id` is globally unique and permanently immutable.**
    - Format: `^[a-z0-9][a-z0-9_-]{1,95}$`.
    - **Timing adjustment** (`start_ms` / `end_ms`) on the same line **keeps** the same `cue_id` and **keeps** `source_rev` unchanged.
-   - **Minor non-semantic typo/punctuation fix** in `source_text` **keeps** `cue_id` and **keeps** `source_rev` unchanged.
+   - **Minor non-semantic formatting fix** in `source_text` (e.g. punctuation, case, or whitespace) **keeps** `cue_id` and **keeps** `source_rev` unchanged. CI accepts these changes when the normalized wording is identical. It requires a revision increment for changes in wording; maintainers must still review punctuation changes that could affect meaning.
    - **Semantic source change** (meaning, speaker intent, or wording change that invalidates existing translations) **keeps** `cue_id` and **increments** `source_rev` (`int >= 1`). Existing translations with a lower `source_rev` automatically become `outdated` without touching any file in `l10n/`.
-   - **Split or merge of lines** must assign **new** `cue_id`s (never renumber subsequent cues) and append every removed `cue_id` to `unit.json`'s `retired_ids`.
+   - **Split, merge, or reconstruct lines**: new segments may receive **new** `cue_id`s even when replacing previously published cues. Keep IDs where the same line can be reliably matched; when the segmentation is rebuilt, retire each replaced old ID in `unit.json`'s `retired_ids` and assign fresh IDs to the new segments. Never reuse a retired ID or renumber unaffected cues. Update the matching translations and worksheets for the new IDs.
 2. **Retired IDs must never be reused.** Validation fails if any active `cue_id` appears in `retired_ids`.
 
 ---

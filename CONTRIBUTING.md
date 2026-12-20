@@ -24,9 +24,9 @@ Partial translations are welcome. To correct source transcription, segmentation,
 
 ## Maintainer notes / 维护说明
 
-Check worksheet paths, locale codes, translation-process details, and CI results before merging. Source corrections should be separate from translation updates. Increment `source_rev` for semantic changes; retain it for timing or punctuation corrections. See [SPEC.md](SPEC.md).
+Check worksheet paths, locale codes, translation-process details, and CI results before merging. Source corrections should be separate from translation updates. Increment `source_rev` for semantic changes; retain it for timing or non-semantic punctuation, case, and whitespace corrections. When reconstructing subtitle lines, assign fresh cue IDs as needed and retire replaced IDs; regenerate the affected worksheets and update their translations. See [SPEC.md](SPEC.md).
 
-合并前核对工作表路径、语种代码、翻译方式说明和 CI 结果。原文修订与译文更新分别处理；语义修改递增 `source_rev`，仅修改时间轴或标点时保留原修订号。详见 [SPEC.md](SPEC.md)。
+合并前核对工作表路径、语种代码、翻译方式说明和 CI 结果。原文修订与译文更新分别处理；语义修改递增 `source_rev`，仅修改时间轴或非语义的标点、大小写、空格时保留原修订号。重建字幕断句时可以为新片段重新分配 ID，将被替换的旧 ID 退役，并同步更新译文及工作表。详见 [SPEC.md](SPEC.md)。
 
 The worksheet is the override for its own `locale + cue_id`. If an accepted
 worksheet already owns a cue, update that row in your PR. For a cue without a
