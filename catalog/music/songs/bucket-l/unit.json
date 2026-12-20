@@ -3,5 +3,30 @@
   "unit_id": "music/songs/bucket-l",
   "title": "music: songs / bucket-l",
   "source_language": "en",
-  "retired_ids": []
+  "retired_ids": [
+    "music_2d5e5d0e_c0011",
+    "music_2d5e5d0e_c0020",
+    "music_4e6fa284_c0001",
+    "music_77cf5e9a_c0015",
+    "music_77cf5e9a_c0018",
+    "music_2d5e5d0e_c0001",
+    "music_2d5e5d0e_c0002",
+    "music_2d5e5d0e_c0003",
+    "music_2d5e5d0e_c0010",
+    "music_2d5e5d0e_c0012",
+    "music_2d5e5d0e_c0013",
+    "music_2d5e5d0e_c0014",
+    "music_2d5e5d0e_c0015",
+    "music_2d5e5d0e_c0016",
+    "music_2d5e5d0e_c0017",
+    "music_2d5e5d0e_c0018",
+    "music_2d5e5d0e_c0019",
+    "music_2d5e5d0e_c0021",
+    "music_2d5e5d0e_c0031",
+    "music_2d5e5d0e_c0032",
+    "music_4e6fa284_c0016",
+    "music_77cf5e9a_c0017",
+    "music_77cf5e9a_c0019",
+    "music_77cf5e9a_c0022"
+  ]
 }
