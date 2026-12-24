@@ -816,6 +816,8 @@
 {"cue_id":"music_a04a77b6_c0064","source_rev":1,"text":"無需焦慮 我們此刻清醒","status":"approved"}
 {"cue_id":"music_a04a77b6_c0065","source_rev":1,"text":"呼出氣息 此刻該釋放","status":"approved"}
 {"cue_id":"music_a04a77b6_c0066","source_rev":1,"text":"無需焦慮","status":"approved"}
+{"cue_id":"music_a28985f9_c0014","source_rev":1,"text":"在所有夢裏","status":"approved"}
+{"cue_id":"music_a28985f9_c0015","source_rev":1,"text":"總對我說","status":"approved"}
 {"cue_id":"music_a28985f9_c0001","source_rev":1,"text":"又一場噩夢","status":"approved"}
 {"cue_id":"music_a28985f9_c0002","source_rev":1,"text":"逃不掉","status":"approved"}
 {"cue_id":"music_a28985f9_c0003","source_rev":1,"text":"我只是出生而已","status":"approved"}
@@ -824,6 +826,11 @@
 {"cue_id":"music_a28985f9_c0006","source_rev":1,"text":"我剛剛出現。","status":"approved"}
 {"cue_id":"music_a28985f9_c0007","source_rev":1,"text":"你總是在對我說","status":"approved"}
 {"cue_id":"music_a28985f9_c0008","source_rev":1,"text":"可你已經不在了","status":"approved"}
+{"cue_id":"music_a28985f9_c0016","source_rev":1,"text":"現在只剩一條出路","status":"approved"}
+{"cue_id":"music_a28985f9_c0017","source_rev":1,"text":"天亮了嗎？","status":"approved"}
+{"cue_id":"music_a28985f9_c0018","source_rev":1,"text":"讓我醒來","status":"approved"}
+{"cue_id":"music_a28985f9_c0019","source_rev":1,"text":"讓我繼續前行","status":"approved"}
+{"cue_id":"music_a28985f9_c0020","source_rev":1,"text":"在夢裏","status":"approved"}
 {"cue_id":"music_a28985f9_c0009","source_rev":1,"text":"你總是在對我說","status":"approved"}
 {"cue_id":"music_a28985f9_c0010","source_rev":1,"text":"現在只剩一條出路","status":"approved"}
 {"cue_id":"music_a28985f9_c0011","source_rev":1,"text":"而只剩一條出路","status":"approved"}
@@ -1001,6 +1008,13 @@
 {"cue_id":"music_c5608ae6_c0025","source_rev":1,"text":"無雨","status":"approved"}
 {"cue_id":"music_c5608ae6_c0026","source_rev":1,"text":"無花","status":"approved"}
 {"cue_id":"music_c5608ae6_c0027","source_rev":1,"text":"是的","status":"approved"}
+{"cue_id":"music_d6908799_c0031","source_rev":1,"text":"現在聽着","status":"approved"}
+{"cue_id":"music_d6908799_c0032","source_rev":1,"text":"身無分文，付不起房租","status":"approved"}
+{"cue_id":"music_d6908799_c0033","source_rev":1,"text":"我幾乎撐不過這一週","status":"approved"}
+{"cue_id":"music_d6908799_c0034","source_rev":1,"text":"週六夜裏，我想好好陪我的女孩","status":"approved"}
+{"cue_id":"music_d6908799_c0035","source_rev":1,"text":"可眼下我入不敷出，不行","status":"approved"}
+{"cue_id":"music_d6908799_c0036","source_rev":1,"text":"我天天拼命幹活，像奴隸一樣","status":"approved"}
+{"cue_id":"music_d6908799_c0037","source_rev":1,"text":"得逃離這老一套，老一套","status":"approved"}
 {"cue_id":"music_d6908799_c0001","source_rev":1,"text":"我需要一個機會能夠讓我逃離這一切","status":"approved"}
 {"cue_id":"music_d6908799_c0002","source_rev":1,"text":"如果你能聽見我的心聲，我會這麼說","status":"approved"}
 {"cue_id":"music_d6908799_c0003","source_rev":1,"text":"我什麼都不需要 只想擁有一段美好時光","status":"approved"}

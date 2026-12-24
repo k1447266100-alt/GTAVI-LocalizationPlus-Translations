@@ -15,6 +15,9 @@
 {"cue_id":"music_06dc3d0a_c0015","source_rev":1,"text":"拼作M A N","status":"approved"}
 {"cue_id":"music_06dc3d0a_c0016","source_rev":1,"text":"我要回去了","status":"approved"}
 {"cue_id":"music_06dc3d0a_c0017","source_rev":1,"text":"小约翰征服者","status":"approved"}
+{"cue_id":"music_06dc3d0a_c0024","source_rev":1,"text":"我是真男人","status":"approved"}
+{"cue_id":"music_06dc3d0a_c0025","source_rev":1,"text":"拼作M A N","status":"approved"}
+{"cue_id":"music_06dc3d0a_c0026","source_rev":1,"text":"男人","status":"approved"}
 {"cue_id":"music_06dc3d0a_c0018","source_rev":1,"text":"我说出的搭讪话","status":"approved"}
 {"cue_id":"music_06dc3d0a_c0019","source_rev":1,"text":"绝不会落空","status":"approved"}
 {"cue_id":"music_06dc3d0a_c0020","source_rev":1,"text":"我和她们做爱的方式","status":"approved"}
@@ -176,6 +179,11 @@
 {"cue_id":"music_11d27de9_c0085","source_rev":1,"text":"这是尼蒂的节奏","status":"approved"}
 {"cue_id":"music_11d27de9_c0086","source_rev":1,"text":"操盘手","status":"approved"}
 {"cue_id":"music_11d27de9_c0087","source_rev":1,"text":"索索戴夫厂牌的混蛋们","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0019","source_rev":1,"text":"我想知道我们是否会微笑","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0020","source_rev":1,"text":"躺在棺材里，而","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0021","source_rev":1,"text":"亲人哀悼那一天","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0022","source_rev":1,"text":"哀悼我们面容的消逝","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0023","source_rev":1,"text":"活着，笑着，双眼睁着","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0001","source_rev":1,"text":"对他们而言是否过于沉重？","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0002","source_rev":1,"text":"就是这样，就是这样，就是这样","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0003","source_rev":1,"text":"看看我吧","status":"approved"}
@@ -184,10 +192,16 @@
 {"cue_id":"music_1d81d1ed_c0006","source_rev":1,"text":"我已支离破碎","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0007","source_rev":1,"text":"强行灌输，让我们听从","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0008","source_rev":1,"text":"每次警告，一个漏了的避孕套","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0024","source_rev":1,"text":"毒苹果献祭混杂的血液","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0025","source_rev":1,"text":"太年轻，不该沉溺幻想","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0026","source_rev":1,"text":"生活方式的代价","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0027","source_rev":1,"text":"染病的母亲拥抱失落","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0028","source_rev":1,"text":"就是这样","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0009","source_rev":1,"text":"看看你自己吧","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0010","source_rev":1,"text":"你已四分五裂","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0011","source_rev":1,"text":"你已四分五裂","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0012","source_rev":1,"text":"看看我们现在这个样子","status":"approved"}
+{"cue_id":"music_1d81d1ed_c0029","source_rev":1,"text":"我已支离破碎","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0013","source_rev":1,"text":"继承我的生活","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0014","source_rev":1,"text":"我已土崩瓦解","status":"approved"}
 {"cue_id":"music_1d81d1ed_c0015","source_rev":1,"text":"就是这样，就是这样，就是这样","status":"approved"}
@@ -1718,6 +1732,8 @@
 {"cue_id":"music_ebdfb9a4_c0057","source_rev":1,"text":"我好着呢","status":"approved"}
 {"cue_id":"music_ebdfb9a4_c0058","source_rev":1,"text":"我好着呢","status":"approved"}
 {"cue_id":"music_ebdfb9a4_c0059","source_rev":1,"text":"让我清静吧","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0033","source_rev":1,"text":"我是个国际男人","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0034","source_rev":1,"text":"跳上飞机，飞往下一片土地","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0001","source_rev":1,"text":"我走遍天下，登上飞机，飞往下一站","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0002","source_rev":1,"text":"女士们、先生们，欢迎搭乘 707 航班","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0003","source_rev":1,"text":"从起飞到落地，预计用时三小时二十分钟","status":"approved"}
@@ -1750,43 +1766,74 @@
 {"cue_id":"music_ee4cc2ec_c0030","source_rev":1,"text":"天下，登上飞机，飞往下一站，落地从不","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0031","source_rev":1,"text":"磨蹭。一切都好。","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0032","source_rev":1,"text":"我走遍天下，登上飞机……","status":"approved"}
-{"cue_id":"music_eeab569e_c0001","source_rev":1,"text":"箭醒了，哎","status":"approved"}
-{"cue_id":"music_eeab569e_c0002","source_rev":1,"text":"箭醒了，哎","status":"approved"}
-{"cue_id":"music_eeab569e_c0003","source_rev":1,"text":"[重复钩句]","status":"approved"}
-{"cue_id":"music_eeab569e_c0004","source_rev":1,"text":"[非语言发声]","status":"approved"}
-{"cue_id":"music_eeab569e_c0005","source_rev":1,"text":"[重复钩句]","status":"approved"}
-{"cue_id":"music_eeab569e_c0006","source_rev":1,"text":"[非语言发声]","status":"approved"}
-{"cue_id":"music_eeab569e_c0007","source_rev":1,"text":"你是那靠近的人，我们已经……","status":"approved"}
-{"cue_id":"music_eeab569e_c0008","source_rev":1,"text":"这个……被知道，是……被知道","status":"approved"}
-{"cue_id":"music_eeab569e_c0009","source_rev":1,"text":"[重复短语]","status":"approved"}
-{"cue_id":"music_eeab569e_c0010","source_rev":1,"text":"奥利维亚和消息/番茄，很多……","status":"approved"}
-{"cue_id":"music_eeab569e_c0011","source_rev":1,"text":"你是那靠近的人，我们已经……","status":"approved"}
-{"cue_id":"music_eeab569e_c0012","source_rev":1,"text":"（吟唱，无实义）","status":"approved"}
-{"cue_id":"music_eeab569e_c0013","source_rev":1,"text":"我们带着悲伤归来","status":"approved"}
-{"cue_id":"music_eeab569e_c0014","source_rev":1,"text":"为男人找到小啤酒的人，他们不再被审判","status":"approved"}
-{"cue_id":"music_eeab569e_c0015","source_rev":1,"text":"再次留在这里，再次留在这里","status":"approved"}
-{"cue_id":"music_eeab569e_c0016","source_rev":1,"text":"再次留在这里，再次留在这里","status":"approved"}
-{"cue_id":"music_eeab569e_c0017","source_rev":1,"text":"再次留在这里，再次留在这里","status":"approved"}
-{"cue_id":"music_eeab569e_c0018","source_rev":1,"text":"再次留在这里，再次留在这里","status":"approved"}
-{"cue_id":"music_eeab569e_c0019","source_rev":1,"text":"仿佛我爱你，仿佛我爱你","status":"approved"}
-{"cue_id":"music_eeab569e_c0020","source_rev":1,"text":"我们会带着悲伤归来，我们会带着悲伤归来","status":"approved"}
-{"cue_id":"music_eeab569e_c0021","source_rev":1,"text":"已经冷却了，孩子们哭泣着","status":"approved"}
-{"cue_id":"music_eeab569e_c0022","source_rev":1,"text":"不要做传信者，我已聚集","status":"approved"}
-{"cue_id":"music_eeab569e_c0023","source_rev":1,"text":"我怀有希望，即使被隐藏，我们坚持，我们坚持","status":"approved"}
-{"cue_id":"music_eeab569e_c0024","source_rev":1,"text":"我们会带着悲伤归来，我们会带着悲伤归来","status":"approved"}
-{"cue_id":"music_eeab569e_c0025","source_rev":1,"text":"已经冷却了，孩子们哭泣着","status":"approved"}
-{"cue_id":"music_eeab569e_c0026","source_rev":2,"text":"[无词人声采样重复]","status":"approved"}
-{"cue_id":"music_eeab569e_c0027","source_rev":1,"text":"我们放松了","status":"approved"}
-{"cue_id":"music_eeab569e_c0028","source_rev":2,"text":"[无词人声采样重复]","status":"approved"}
-{"cue_id":"music_eeab569e_c0029","source_rev":1,"text":"我们放松了","status":"approved"}
-{"cue_id":"music_eeab569e_c0030","source_rev":1,"text":"又有空间了","status":"approved"}
-{"cue_id":"music_eeab569e_c0031","source_rev":1,"text":"又有空间了","status":"approved"}
-{"cue_id":"music_eeab569e_c0032","source_rev":1,"text":"他们来了","status":"approved"}
-{"cue_id":"music_eeab569e_c0033","source_rev":1,"text":"他们来了","status":"approved"}
-{"cue_id":"music_eeab569e_c0034","source_rev":1,"text":"啊 啊 啊","status":"approved"}
-{"cue_id":"music_eeab569e_c0035","source_rev":1,"text":"他们来了","status":"approved"}
-{"cue_id":"music_eeab569e_c0036","source_rev":1,"text":"他们来了","status":"approved"}
-{"cue_id":"music_eeab569e_c0037","source_rev":1,"text":"他们来了","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0035","source_rev":1,"text":"我一落地，绝不拖泥带水","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0036","source_rev":1,"text":"联络本地人，问声近来如何","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0037","source_rev":1,"text":"我是个国际男人","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0038","source_rev":1,"text":"跳上飞机，飞往下一片土地","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0039","source_rev":1,"text":"我一落地，绝不拖泥带水","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0040","source_rev":1,"text":"一切安好，活儿在手中","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0041","source_rev":1,"text":"航班现已抵达国际机场","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0042","source_rev":1,"text":"当地时间是上午8点35分，室外","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0043","source_rev":1,"text":"气温是宜人的28度","status":"approved"}
+{"cue_id":"music_eeab569e_c0001","source_rev":2,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0038","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0002","source_rev":2,"text":"伊萨卡醒来了，嘿，嘿-嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0039","source_rev":1,"text":"伊萨卡醒来了，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0003","source_rev":2,"text":"醒来吧，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0040","source_rev":1,"text":"（嘿，嘿-嘿-嘿）","status":"approved"}
+{"cue_id":"music_eeab569e_c0004","source_rev":2,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0041","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0042","source_rev":1,"text":"伊萨卡醒来了，嘿，嘿-嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0043","source_rev":1,"text":"伊萨卡醒来了，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0007","source_rev":2,"text":"醒来吧，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0044","source_rev":1,"text":"（嘿，嘿-嘿-嘿）","status":"approved"}
+{"cue_id":"music_eeab569e_c0045","source_rev":1,"text":"别来烦我，否则我要发火了","status":"approved"}
+{"cue_id":"music_eeab569e_c0008","source_rev":2,"text":"别惹我生气，我可不好惹","status":"approved"}
+{"cue_id":"music_eeab569e_c0009","source_rev":2,"text":"我早上六点回来，早上六点回来","status":"approved"}
+{"cue_id":"music_eeab569e_c0010","source_rev":2,"text":"别去 Viano 找女孩，那儿全是男孩","status":"approved"}
+{"cue_id":"music_eeab569e_c0011","source_rev":2,"text":"别来烦我，否则我要发火了","status":"approved"}
+{"cue_id":"music_eeab569e_c0012","source_rev":2,"text":"别惹我生气，我可不好惹","status":"approved"}
+{"cue_id":"music_eeab569e_c0013","source_rev":2,"text":"我早上六点回来，早上六点回来","status":"approved"}
+{"cue_id":"music_eeab569e_c0014","source_rev":2,"text":"别去 Viano 找女孩，那儿全是男孩","status":"approved"}
+{"cue_id":"music_eeab569e_c0046","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0047","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0048","source_rev":1,"text":"伊萨卡醒来了，嘿，嘿-嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0015","source_rev":2,"text":"伊萨卡醒来了，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0016","source_rev":2,"text":"醒来吧，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0049","source_rev":1,"text":"（嘿，嘿-嘿-嘿）","status":"approved"}
+{"cue_id":"music_eeab569e_c0050","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0051","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0052","source_rev":1,"text":"伊萨卡醒来了，嘿，嘿-嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0017","source_rev":2,"text":"伊萨卡醒来了，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0018","source_rev":2,"text":"醒来吧，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0053","source_rev":1,"text":"（嘿，嘿-嘿-嘿）","status":"approved"}
+{"cue_id":"music_eeab569e_c0019","source_rev":2,"text":"别来烦我，否则我要发火了","status":"approved"}
+{"cue_id":"music_eeab569e_c0054","source_rev":1,"text":"别惹我生气，我可不好惹","status":"approved"}
+{"cue_id":"music_eeab569e_c0020","source_rev":2,"text":"我早上六点回来，早上六点回来","status":"approved"}
+{"cue_id":"music_eeab569e_c0021","source_rev":2,"text":"别去 Viano 找女孩，那儿全是男孩","status":"approved"}
+{"cue_id":"music_eeab569e_c0022","source_rev":2,"text":"别来烦我，否则我要发火了","status":"approved"}
+{"cue_id":"music_eeab569e_c0023","source_rev":2,"text":"别惹我生气，我可不好惹","status":"approved"}
+{"cue_id":"music_eeab569e_c0024","source_rev":2,"text":"我早上六点回来，早上六点回来","status":"approved"}
+{"cue_id":"music_eeab569e_c0025","source_rev":2,"text":"别去 Viano 找女孩，那儿全是男孩","status":"approved"}
+{"cue_id":"music_eeab569e_c0055","source_rev":1,"text":"（别来烦我，否则我要发火了）","status":"approved"}
+{"cue_id":"music_eeab569e_c0056","source_rev":1,"text":"（别惹我生气，我可不好惹）","status":"approved"}
+{"cue_id":"music_eeab569e_c0057","source_rev":1,"text":"（我早上六点回来，早上六点回来）","status":"approved"}
+{"cue_id":"music_eeab569e_c0027","source_rev":2,"text":"别去 Viano 找女孩，那儿全是男孩","status":"approved"}
+{"cue_id":"music_eeab569e_c0058","source_rev":1,"text":"（别来烦我，否则我要发火了）","status":"approved"}
+{"cue_id":"music_eeab569e_c0059","source_rev":1,"text":"（别惹我生气，我可不好惹）","status":"approved"}
+{"cue_id":"music_eeab569e_c0060","source_rev":1,"text":"（我早上六点回来，早上六点回来）","status":"approved"}
+{"cue_id":"music_eeab569e_c0029","source_rev":2,"text":"别去 Viano 找女孩，那儿全是男孩","status":"approved"}
+{"cue_id":"music_eeab569e_c0030","source_rev":2,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0061","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0062","source_rev":1,"text":"伊萨卡醒来了，嘿，嘿-嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0031","source_rev":2,"text":"伊萨卡醒来了，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0063","source_rev":1,"text":"醒来吧，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0034","source_rev":2,"text":"（嘿，嘿-嘿-嘿）","status":"approved"}
+{"cue_id":"music_eeab569e_c0064","source_rev":1,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0035","source_rev":2,"text":"伊萨卡醒来了，嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0065","source_rev":1,"text":"伊萨卡醒来了，嘿，嘿-嘿","status":"approved"}
+{"cue_id":"music_eeab569e_c0036","source_rev":2,"text":"伊萨卡醒来了，醒来吧","status":"approved"}
+{"cue_id":"music_eeab569e_c0066","source_rev":1,"text":"醒来吧，醒来吧","status":"approved"}
 {"cue_id":"music_fd5d862f_c0001","source_rev":1,"text":"耶。","status":"approved"}
 {"cue_id":"music_fd5d862f_c0002","source_rev":1,"text":"我是你们的兄弟 布莱克。","status":"approved"}
 {"cue_id":"music_fd5d862f_c0003","source_rev":1,"text":"也叫 Da Da。","status":"approved"}

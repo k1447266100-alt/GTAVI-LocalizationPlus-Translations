@@ -2136,26 +2136,81 @@
 {"cue_id":"music_7c270d57_c0046","source_rev":1,"text":"你永远也逃不开我的爱。","status":"approved"}
 {"cue_id":"music_7c270d57_c0047","source_rev":1,"text":"你我能热得发烫。","status":"approved"}
 {"cue_id":"music_7c270d57_c0048","source_rev":1,"text":"可以，可以……","status":"approved"}
-{"cue_id":"music_8470acd5_c0001","source_rev":1,"text":"你一份，我一份；我想好好享受。","status":"approved"}
-{"cue_id":"music_8470acd5_c0002","source_rev":1,"text":"你一份，我一份；我想好好享受。","status":"approved"}
-{"cue_id":"music_8470acd5_c0003","source_rev":1,"text":"要是你想跳舞，就来跳海螺汤舞","status":"approved"}
-{"cue_id":"music_8470acd5_c0004","source_rev":1,"text":"我想喝汤","status":"approved"}
-{"cue_id":"music_8470acd5_c0005","source_rev":1,"text":"我还想接着尽兴","status":"approved"}
-{"cue_id":"music_8470acd5_c0006","source_rev":1,"text":"扭扭腰，再摆摆胯","status":"approved"}
-{"cue_id":"music_8470acd5_c0007","source_rev":1,"text":"想跳舞，想痛快玩一场","status":"approved"}
-{"cue_id":"music_8470acd5_c0008","source_rev":1,"text":"那就来跳海螺汤舞","status":"approved"}
-{"cue_id":"music_8470acd5_c0009","source_rev":1,"text":"嘿，我想喝汤","status":"approved"}
-{"cue_id":"music_8470acd5_c0010","source_rev":1,"text":"我还想接着尽兴","status":"approved"}
-{"cue_id":"music_8470acd5_c0011","source_rev":1,"text":"我想喝汤，你一份、我一份","status":"approved"}
-{"cue_id":"music_8470acd5_c0012","source_rev":1,"text":"我还想接着尽兴","status":"approved"}
-{"cue_id":"music_8470acd5_c0013","source_rev":1,"text":"想跳舞就来跳海螺汤舞！我想喝汤","status":"approved"}
-{"cue_id":"music_8470acd5_c0014","source_rev":1,"text":"把胯甩开！","status":"approved"}
-{"cue_id":"music_8470acd5_c0015","source_rev":1,"text":"摆胯！","status":"approved"}
-{"cue_id":"music_8470acd5_c0016","source_rev":1,"text":"我想喝汤，你一份、我一份","status":"approved"}
-{"cue_id":"music_8470acd5_c0017","source_rev":1,"text":"扭扭腰，再摆摆胯","status":"approved"}
-{"cue_id":"music_8470acd5_c0018","source_rev":1,"text":"想跳舞，想痛快玩一场","status":"approved"}
-{"cue_id":"music_8470acd5_c0019","source_rev":1,"text":"来一碗海螺汤","status":"approved"}
-{"cue_id":"music_8470acd5_c0020","source_rev":1,"text":"听好了！","status":"approved"}
+{"cue_id":"music_8470acd5_c0021","source_rev":1,"text":"嘿！","status":"approved"}
+{"cue_id":"music_8470acd5_c0022","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0001","source_rev":2,"text":"尤皮帕蒂，尤皮帕蒂","status":"approved"}
+{"cue_id":"music_8470acd5_c0023","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0024","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0002","source_rev":2,"text":"尤皮帕蒂，尤皮帕蒂","status":"approved"}
+{"cue_id":"music_8470acd5_c0025","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0026","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0027","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0028","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0029","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0003","source_rev":2,"text":"如果你想跳舞","status":"approved"}
+{"cue_id":"music_8470acd5_c0030","source_rev":1,"text":"海螺汤","status":"approved"}
+{"cue_id":"music_8470acd5_c0031","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0032","source_rev":1,"text":"尤皮帕蒂，尤皮帕蒂","status":"approved"}
+{"cue_id":"music_8470acd5_c0033","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0034","source_rev":1,"text":"尤皮，尤皮","status":"approved"}
+{"cue_id":"music_8470acd5_c0004","source_rev":2,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0005","source_rev":2,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0006","source_rev":2,"text":"扭动腰肢","status":"approved"}
+{"cue_id":"music_8470acd5_c0035","source_rev":1,"text":"摆动臀部","status":"approved"}
+{"cue_id":"music_8470acd5_c0007","source_rev":2,"text":"如果你想跳舞","status":"approved"}
+{"cue_id":"music_8470acd5_c0036","source_rev":1,"text":"如果你想尽情享受","status":"approved"}
+{"cue_id":"music_8470acd5_c0037","source_rev":1,"text":"如果你想跳舞","status":"approved"}
+{"cue_id":"music_8470acd5_c0008","source_rev":2,"text":"海螺汤","status":"approved"}
+{"cue_id":"music_8470acd5_c0009","source_rev":2,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0010","source_rev":2,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0038","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0011","source_rev":2,"text":"尤皮帕蒂，尤皮帕蒂","status":"approved"}
+{"cue_id":"music_8470acd5_c0039","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0040","source_rev":1,"text":"尤皮，尤皮","status":"approved"}
+{"cue_id":"music_8470acd5_c0041","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0012","source_rev":2,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0042","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0043","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0044","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0045","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0013","source_rev":2,"text":"如果你想跳舞","status":"approved"}
+{"cue_id":"music_8470acd5_c0046","source_rev":1,"text":"海螺汤","status":"approved"}
+{"cue_id":"music_8470acd5_c0047","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0048","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0049","source_rev":1,"text":"尤皮，尤皮","status":"approved"}
+{"cue_id":"music_8470acd5_c0050","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0051","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0052","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0053","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0054","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0055","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0056","source_rev":1,"text":"瓦塔吉内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0057","source_rev":1,"text":"瓦塔吉内吉 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0058","source_rev":1,"text":"摇起来，摇起来！","status":"approved"}
+{"cue_id":"music_8470acd5_c0059","source_rev":1,"text":"腰肢，腰肢，腰肢，腰肢","status":"approved"}
+{"cue_id":"music_8470acd5_c0060","source_rev":1,"text":"腰肢，腰肢，腰肢","status":"approved"}
+{"cue_id":"music_8470acd5_c0061","source_rev":1,"text":"知道谁来了吗？","status":"approved"}
+{"cue_id":"music_8470acd5_c0062","source_rev":1,"text":"Banda Blanca！哇","status":"approved"}
+{"cue_id":"music_8470acd5_c0063","source_rev":1,"text":"里基提基，里基提基，里基提基，里基提基","status":"approved"}
+{"cue_id":"music_8470acd5_c0064","source_rev":1,"text":"里基提基，里基提基，里基提基，里基提基","status":"approved"}
+{"cue_id":"music_8470acd5_c0014","source_rev":2,"text":"放松臀部！嘿！","status":"approved"}
+{"cue_id":"music_8470acd5_c0015","source_rev":2,"text":"臀部！嘿，嘿，嘿！","status":"approved"}
+{"cue_id":"music_8470acd5_c0065","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0066","source_rev":1,"text":"尤皮帕蒂，尤皮帕蒂","status":"approved"}
+{"cue_id":"music_8470acd5_c0067","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0068","source_rev":1,"text":"尤皮，尤皮","status":"approved"}
+{"cue_id":"music_8470acd5_c0069","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0070","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0017","source_rev":2,"text":"扭动腰肢","status":"approved"}
+{"cue_id":"music_8470acd5_c0071","source_rev":1,"text":"摆动臀部","status":"approved"}
+{"cue_id":"music_8470acd5_c0018","source_rev":2,"text":"如果你想跳舞","status":"approved"}
+{"cue_id":"music_8470acd5_c0072","source_rev":1,"text":"如果你想尽情享受","status":"approved"}
+{"cue_id":"music_8470acd5_c0073","source_rev":1,"text":"如果你想点歌","status":"approved"}
+{"cue_id":"music_8470acd5_c0019","source_rev":2,"text":"海螺汤，嘿！","status":"approved"}
+{"cue_id":"music_8470acd5_c0074","source_rev":1,"text":"瓦塔内吉 孔苏普","status":"approved"}
+{"cue_id":"music_8470acd5_c0075","source_rev":1,"text":"乌利瓦尼 瓦纳加","status":"approved"}
+{"cue_id":"music_8470acd5_c0076","source_rev":1,"text":"尤皮","status":"approved"}
+{"cue_id":"music_8470acd5_c0020","source_rev":2,"text":"瞧瞧","status":"approved"}
 {"cue_id":"music_855305bd_c0001","source_rev":1,"text":"我经历过起起落落，也曾四处闯荡","status":"approved"}
 {"cue_id":"music_855305bd_c0002","source_rev":1,"text":"我迷惑不解近乎恐惧","status":"approved"}
 {"cue_id":"music_855305bd_c0003","source_rev":1,"text":"但每到深夜 我仍然听到你唤我的名字","status":"approved"}
@@ -2692,6 +2747,7 @@
 {"cue_id":"music_ae594350_c0056","source_rev":1,"text":"我的时间线上都是鸟，就叫它推特","status":"approved"}
 {"cue_id":"music_ae594350_c0057","source_rev":1,"text":"钞票 钞票","status":"approved"}
 {"cue_id":"music_ae594350_c0058","source_rev":1,"text":"钞票 钞票","status":"approved"}
+{"cue_id":"music_af26496d_c0049","source_rev":1,"text":"她为生活拼命工作","status":"approved"}
 {"cue_id":"music_af26496d_c0001","source_rev":1,"text":"如此辛苦赚钱 亲爱的","status":"approved"}
 {"cue_id":"music_af26496d_c0002","source_rev":1,"text":"她为生活拼命工作","status":"approved"}
 {"cue_id":"music_af26496d_c0003","source_rev":1,"text":"所以你该好好待她","status":"approved"}
@@ -2729,6 +2785,9 @@
 {"cue_id":"music_af26496d_c0035","source_rev":1,"text":"此刻正是好时光","status":"approved"}
 {"cue_id":"music_af26496d_c0036","source_rev":1,"text":"永不背叛自己","status":"approved"}
 {"cue_id":"music_af26496d_c0037","source_rev":1,"text":"她绝不会妥协","status":"approved"}
+{"cue_id":"music_af26496d_c0050","source_rev":1,"text":"不为一张钞票","status":"approved"}
+{"cue_id":"music_af26496d_c0051","source_rev":1,"text":"她拼命工作","status":"approved"}
+{"cue_id":"music_af26496d_c0052","source_rev":1,"text":"她为生活拼命工作","status":"approved"}
 {"cue_id":"music_af26496d_c0038","source_rev":1,"text":"如此辛苦赚钱 亲爱的","status":"approved"}
 {"cue_id":"music_af26496d_c0039","source_rev":1,"text":"她为生活拼命工作","status":"approved"}
 {"cue_id":"music_af26496d_c0040","source_rev":1,"text":"所以你该好好待她","status":"approved"}
@@ -3824,46 +3883,36 @@
 {"cue_id":"music_fbcc3206_c0016","source_rev":1,"text":"太多次说着“一切安好”，银辉正从你眼底","status":"approved"}
 {"cue_id":"music_fbcc3206_c0017","source_rev":1,"text":"滑落，别慌，不必逃，不必跑","status":"approved"}
 {"cue_id":"music_fbcc3206_c0018","source_rev":1,"text":"你我之间从没有终点，到最后，始终只剩——","status":"approved"}
-{"cue_id":"music_fca7162a_c0001","source_rev":1,"text":"钻石","status":"approved"}
-{"cue_id":"music_fca7162a_c0002","source_rev":1,"text":"和尘埃","status":"approved"}
-{"cue_id":"music_fca7162a_c0003","source_rev":1,"text":"富人优先","status":"approved"}
-{"cue_id":"music_fca7162a_c0004","source_rev":1,"text":"兰博基尼","status":"approved"}
-{"cue_id":"music_fca7162a_c0005","source_rev":1,"text":"鱼子酱","status":"approved"}
-{"cue_id":"music_fca7162a_c0006","source_rev":1,"text":"干马提尼","status":"approved"}
-{"cue_id":"music_fca7162a_c0007","source_rev":1,"text":"香格里拉","status":"approved"}
-{"cue_id":"music_fca7162a_c0008","source_rev":1,"text":"我感觉心潮澎湃","status":"approved"}
-{"cue_id":"music_fca7162a_c0009","source_rev":1,"text":"在我的内心深处","status":"approved"}
-{"cue_id":"music_fca7162a_c0010","source_rev":1,"text":"但我会让它重获自由","status":"approved"}
-{"cue_id":"music_fca7162a_c0011","source_rev":1,"text":"我要进去了","status":"approved"}
-{"cue_id":"music_fca7162a_c0012","source_rev":1,"text":"去往罪恶之城","status":"approved"}
-{"cue_id":"music_fca7162a_c0013","source_rev":1,"text":"我会大获全胜","status":"approved"}
-{"cue_id":"music_fca7162a_c0014","source_rev":1,"text":"在罪恶之城","status":"approved"}
-{"cue_id":"music_fca7162a_c0015","source_rev":1,"text":"灯火通明的地方","status":"approved"}
-{"cue_id":"music_fca7162a_c0016","source_rev":1,"text":"今晚尽情狂欢","status":"approved"}
-{"cue_id":"music_fca7162a_c0017","source_rev":1,"text":"我会大获全胜","status":"approved"}
-{"cue_id":"music_fca7162a_c0018","source_rev":1,"text":"在罪恶之城","status":"approved"}
-{"cue_id":"music_fca7162a_c0019","source_rev":1,"text":"让我为你卷一支烟 宝贝","status":"approved"}
-{"cue_id":"music_fca7162a_c0020","source_rev":1,"text":"梯子","status":"approved"}
-{"cue_id":"music_fca7162a_c0021","source_rev":1,"text":"和蛇","status":"approved"}
-{"cue_id":"music_fca7162a_c0022","source_rev":1,"text":"梯子给予","status":"approved"}
-{"cue_id":"music_fca7162a_c0023","source_rev":1,"text":"蛇夺走","status":"approved"}
-{"cue_id":"music_fca7162a_c0024","source_rev":1,"text":"富人 穷人","status":"approved"}
-{"cue_id":"music_fca7162a_c0025","source_rev":1,"text":"乞丐 小偷","status":"approved"}
-{"cue_id":"music_fca7162a_c0026","source_rev":1,"text":"根本没有一丝希望","status":"approved"}
-{"cue_id":"music_fca7162a_c0027","source_rev":1,"text":"这是我的信念","status":"approved"}
-{"cue_id":"music_fca7162a_c0028","source_rev":1,"text":"手指粗肥","status":"approved"}
-{"cue_id":"music_fca7162a_c0029","source_rev":1,"text":"钻石吉姆","status":"approved"}
-{"cue_id":"music_fca7162a_c0030","source_rev":1,"text":"陷入困境","status":"approved"}
-{"cue_id":"music_fca7162a_c0031","source_rev":1,"text":"我们抬进了一口棺材！","status":"approved"}
-{"cue_id":"music_fca7162a_c0032","source_rev":1,"text":"所以转动轮盘，切一切牌","status":"approved"}
-{"cue_id":"music_fca7162a_c0033","source_rev":1,"text":"再掷出那些做过手脚的骰子","status":"approved"}
-{"cue_id":"music_fca7162a_c0034","source_rev":1,"text":"让跳舞的女孩来吧","status":"approved"}
-{"cue_id":"music_fca7162a_c0035","source_rev":1,"text":"把香槟冰起来","status":"approved"}
-{"cue_id":"music_fca7162a_c0036","source_rev":1,"text":"我要进去了","status":"approved"}
-{"cue_id":"music_fca7162a_c0037","source_rev":1,"text":"去往罪恶之城","status":"approved"}
-{"cue_id":"music_fca7162a_c0038","source_rev":1,"text":"我会大获全胜","status":"approved"}
-{"cue_id":"music_fca7162a_c0039","source_rev":1,"text":"在罪恶之城","status":"approved"}
-{"cue_id":"music_fca7162a_c0040","source_rev":1,"text":"灯火通明的地方","status":"approved"}
-{"cue_id":"music_fca7162a_c0041","source_rev":1,"text":"今晚尽情狂欢","status":"approved"}
-{"cue_id":"music_fca7162a_c0042","source_rev":1,"text":"我要进去了","status":"approved"}
-{"cue_id":"music_fca7162a_c0043","source_rev":1,"text":"去往罪恶之城","status":"approved"}
+{"cue_id":"music_fca7162a_c0001","source_rev":2,"text":"钻石与尘土","status":"approved"}
+{"cue_id":"music_fca7162a_c0044","source_rev":1,"text":"穷人垫后，富人优先","status":"approved"}
+{"cue_id":"music_fca7162a_c0004","source_rev":2,"text":"兰博基尼，鱼子酱","status":"approved"}
+{"cue_id":"music_fca7162a_c0006","source_rev":2,"text":"干马提尼，香格里拉","status":"approved"}
+{"cue_id":"music_fca7162a_c0008","source_rev":2,"text":"我心中有一股灼热的感觉","status":"approved"}
+{"cue_id":"music_fca7162a_c0009","source_rev":2,"text":"在内心深处","status":"approved"}
+{"cue_id":"music_fca7162a_c0045","source_rev":1,"text":"它在渴望","status":"approved"}
+{"cue_id":"music_fca7162a_c0010","source_rev":1,"text":"但我要把它释放出来","status":"approved"}
+{"cue_id":"music_fca7162a_c0011","source_rev":2,"text":"我要进入罪恶之城","status":"approved"}
+{"cue_id":"music_fca7162a_c0013","source_rev":2,"text":"我要在罪恶之城赢一把","status":"approved"}
+{"cue_id":"music_fca7162a_c0015","source_rev":1,"text":"那里灯火通明","status":"approved"}
+{"cue_id":"music_fca7162a_c0016","source_rev":1,"text":"今晚就在城里狂欢","status":"approved"}
+{"cue_id":"music_fca7162a_c0017","source_rev":2,"text":"我要在罪恶之城赢一把","status":"approved"}
+{"cue_id":"music_fca7162a_c0019","source_rev":2,"text":"哦，让我带着你翻滚吧，宝贝","status":"approved"}
+{"cue_id":"music_fca7162a_c0020","source_rev":2,"text":"梯子与蛇","status":"approved"}
+{"cue_id":"music_fca7162a_c0022","source_rev":2,"text":"梯子给予，蛇来索取","status":"approved"}
+{"cue_id":"music_fca7162a_c0024","source_rev":1,"text":"富人，穷人","status":"approved"}
+{"cue_id":"music_fca7162a_c0025","source_rev":2,"text":"乞丐，小偷","status":"approved"}
+{"cue_id":"music_fca7162a_c0026","source_rev":2,"text":"在地狱里毫无希望","status":"approved"}
+{"cue_id":"music_fca7162a_c0027","source_rev":1,"text":"这就是我的信条","status":"approved"}
+{"cue_id":"music_fca7162a_c0028","source_rev":2,"text":"“手指”弗雷迪","status":"approved"}
+{"cue_id":"music_fca7162a_c0029","source_rev":1,"text":"“钻石”吉姆","status":"approved"}
+{"cue_id":"music_fca7162a_c0046","source_rev":1,"text":"他们正蓄势待发","status":"approved"}
+{"cue_id":"music_fca7162a_c0031","source_rev":2,"text":"小心，我来了","status":"approved"}
+{"cue_id":"music_fca7162a_c0032","source_rev":1,"text":"转动轮盘，切开牌堆","status":"approved"}
+{"cue_id":"music_fca7162a_c0033","source_rev":2,"text":"掷出那些灌铅骰子","status":"approved"}
+{"cue_id":"music_fca7162a_c0034","source_rev":2,"text":"叫上跳舞的女孩们","status":"approved"}
+{"cue_id":"music_fca7162a_c0035","source_rev":1,"text":"把香槟冰上","status":"approved"}
+{"cue_id":"music_fca7162a_c0036","source_rev":2,"text":"我要进入罪恶之城","status":"approved"}
+{"cue_id":"music_fca7162a_c0038","source_rev":2,"text":"我要在罪恶之城赢一把","status":"approved"}
+{"cue_id":"music_fca7162a_c0040","source_rev":1,"text":"那里灯火通明","status":"approved"}
+{"cue_id":"music_fca7162a_c0041","source_rev":1,"text":"今晚就在城里狂欢","status":"approved"}
+{"cue_id":"music_fca7162a_c0042","source_rev":2,"text":"我要进入罪恶之城","status":"approved"}

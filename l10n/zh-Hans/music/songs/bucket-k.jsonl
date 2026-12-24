@@ -71,6 +71,8 @@
 {"cue_id":"music_30dd1e73_c0026","source_rev":1,"text":"在他出现之前 她早属于我","status":"approved"}
 {"cue_id":"music_30dd1e73_c0027","source_rev":1,"text":"别说\"我愿意\" 快说\"再见吧\"","status":"approved"}
 {"cue_id":"music_30dd1e73_c0028","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
+{"cue_id":"music_30dd1e73_c0034","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
+{"cue_id":"music_30dd1e73_c0035","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0029","source_rev":1,"text":"在他出现之前 她早属于我","status":"approved"}
 {"cue_id":"music_30dd1e73_c0030","source_rev":1,"text":"别说“我愿意”。","status":"approved"}
 {"cue_id":"music_30dd1e73_c0031","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
@@ -142,20 +144,35 @@
 {"cue_id":"music_3ea777c5_c0065","source_rev":1,"text":"我弄上了","status":"approved"}
 {"cue_id":"music_3ea777c5_c0066","source_rev":1,"text":"嗯呔","status":"approved"}
 {"cue_id":"music_3ea777c5_c0067","source_rev":1,"text":"唷，唷，唷，唷，唷，唷。","status":"approved"}
-{"cue_id":"music_3ee071c2_c0001","source_rev":1,"text":"噢、噢、噢。来跳吧，来跳吧。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0001","source_rev":2,"text":"噢、噢、噢。来跳吧，来跳吧。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0002","source_rev":1,"text":"接着跳。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0003","source_rev":1,"text":"噢、噢、噢。来跳吧，来跳吧。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0004","source_rev":1,"text":"接着跳。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0015","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0016","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0017","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
+{"cue_id":"music_3ee071c2_c0018","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
 {"cue_id":"music_3ee071c2_c0005","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0006","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0007","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0008","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0019","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0020","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0021","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0022","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0023","source_rev":1,"text":"来跳吧，来跳吧。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0009","source_rev":1,"text":"呼，来跳吧，来跳吧，接着跳！","status":"approved"}
 {"cue_id":"music_3ee071c2_c0010","source_rev":1,"text":"呼，来跳吧，来跳吧，接着跳！","status":"approved"}
+{"cue_id":"music_3ee071c2_c0024","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0025","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
+{"cue_id":"music_3ee071c2_c0026","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
+{"cue_id":"music_3ee071c2_c0027","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
 {"cue_id":"music_3ee071c2_c0011","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0012","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0013","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0014","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0028","source_rev":1,"text":"噢，呼，来跳吧，来跳吧，接着跳。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0029","source_rev":1,"text":"噢，呼，来跳吧，来跳吧，接着跳。","status":"approved"}
 {"cue_id":"music_6b616d69_c0001","source_rev":1,"text":"噢，吧咕嘎，咕嘎\n啊—啊，吧咕嘎","status":"approved"}
 {"cue_id":"music_6b616d69_c0002","source_rev":1,"text":"噢，吧咕嘎\n咕嘎，啊—啊\n咕嘎，吧啊咕嘎","status":"approved"}
 {"cue_id":"music_6b616d69_c0003","source_rev":1,"text":"真是个俏佳人\n吧，吧","status":"approved"}

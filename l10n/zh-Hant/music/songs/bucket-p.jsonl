@@ -29,6 +29,11 @@
 {"cue_id":"music_02b0902b_c0029","source_rev":1,"text":"所有穿着時髦鞋的孩子們","status":"approved"}
 {"cue_id":"music_02b0902b_c0030","source_rev":1,"text":"你們快點跑，快點跑","status":"approved"}
 {"cue_id":"music_02b0902b_c0031","source_rev":1,"text":"你們快點跑，快點跑","status":"approved"}
+{"cue_id":"music_02b0902b_c0049","source_rev":1,"text":"你最好跑，最好跑得比我的子彈還快","status":"approved"}
+{"cue_id":"music_02b0902b_c0050","source_rev":1,"text":"跑吧，跑吧，跑吧，跑吧，跑吧，跑吧","status":"approved"}
+{"cue_id":"music_02b0902b_c0051","source_rev":1,"text":"跑吧，跑吧，跑吧，跑吧","status":"approved"}
+{"cue_id":"music_02b0902b_c0052","source_rev":1,"text":"跑吧，跑吧，跑吧，跑吧，跑吧，跑吧","status":"approved"}
+{"cue_id":"music_02b0902b_c0053","source_rev":1,"text":"跑吧，跑吧，跑吧，跑吧","status":"approved"}
 {"cue_id":"music_02b0902b_c0032","source_rev":1,"text":"所有穿着時髦鞋的孩子們","status":"approved"}
 {"cue_id":"music_02b0902b_c0033","source_rev":1,"text":"你們快點跑，快點跑","status":"approved"}
 {"cue_id":"music_02b0902b_c0034","source_rev":1,"text":"跑得過我的槍","status":"approved"}
@@ -1245,6 +1250,7 @@
 {"cue_id":"music_b9b8ee88_c0078","source_rev":1,"text":"我今兒就告訴你，好日子在後頭","status":"approved"}
 {"cue_id":"music_b9b8ee88_c0079","source_rev":1,"text":"當遊戲不再爲了發薪日而控制我","status":"approved"}
 {"cue_id":"music_b9b8ee88_c0080","source_rev":1,"text":"來自四面八方","status":"approved"}
+{"cue_id":"music_bd102db1_c0015","source_rev":1,"text":"我們已經揹負了太多責任。","status":"approved"}
 {"cue_id":"music_bd102db1_c0001","source_rev":1,"text":"帶我們去天堂吧","status":"approved"}
 {"cue_id":"music_bd102db1_c0002","source_rev":1,"text":"張開翅膀飛翔吧","status":"approved"}
 {"cue_id":"music_bd102db1_c0003","source_rev":1,"text":"我可以帶你去任何地方，我不在乎，我只想飛翔","status":"approved"}
@@ -1255,6 +1261,10 @@
 {"cue_id":"music_bd102db1_c0008","source_rev":1,"text":"帶我們去天堂吧","status":"approved"}
 {"cue_id":"music_bd102db1_c0009","source_rev":1,"text":"生命太短暫，我們不能不自由","status":"approved"}
 {"cue_id":"music_bd102db1_c0010","source_rev":1,"text":"張開翅膀飛翔吧","status":"approved"}
+{"cue_id":"music_bd102db1_c0016","source_rev":1,"text":"帶走你的垃圾，隨你選擇","status":"approved"}
+{"cue_id":"music_bd102db1_c0017","source_rev":1,"text":"把一切拋在身後","status":"approved"}
+{"cue_id":"music_bd102db1_c0018","source_rev":1,"text":"我們時間不多了","status":"approved"}
+{"cue_id":"music_bd102db1_c0019","source_rev":1,"text":"我們已經揹負了太多責任。","status":"approved"}
 {"cue_id":"music_bd102db1_c0011","source_rev":1,"text":"帶我們去天堂吧","status":"approved"}
 {"cue_id":"music_bd102db1_c0012","source_rev":1,"text":"張開翅膀飛翔吧","status":"approved"}
 {"cue_id":"music_bd102db1_c0013","source_rev":1,"text":"帶我們去天堂吧","status":"approved"}
