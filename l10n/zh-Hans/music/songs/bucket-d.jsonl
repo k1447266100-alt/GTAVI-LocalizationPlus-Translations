@@ -755,7 +755,7 @@
 {"cue_id":"music_4a8a0022_c0097","source_rev":2,"text":"你得找到解药，否则我们会死是的 即将消亡","status":"approved"}
 {"cue_id":"music_4a8a0022_c0098","source_rev":2,"text":"我实在不知道 不知道","status":"approved"}
 {"cue_id":"music_4a8a0022_c0119","source_rev":1,"text":"医生医生医生","status":"approved"}
-{"cue_id":"music_4a8a0022_c0058","source_rev":2,"text":"节拍医生。医生医生医生医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0058","source_rev":2,"text":"节拍医生，医生医生","status":"approved"}
 {"cue_id":"music_4a8a0022_c0063","source_rev":2,"text":"节拍医生。医生医生医生医生","status":"approved"}
 {"cue_id":"music_4a8a0022_c0068","source_rev":2,"text":"节拍医生。医生医生医生医生","status":"approved"}
 {"cue_id":"music_4a8a0022_c0073","source_rev":2,"text":"节拍医生。医生","status":"approved"}
@@ -888,8 +888,8 @@
 {"cue_id":"music_5f1c8a2a_c0004","source_rev":1,"text":"我的主啊，那雨下得多大！","status":"approved"}
 {"cue_id":"music_5f1c8a2a_c0005","source_rev":1,"text":"孩子们，说说看，那场雨是不是大得很？","status":"approved"}
 {"cue_id":"music_5f1c8a2a_c0006","source_rev":2,"text":"那场雨啊，我的主，","status":"approved"}
-{"cue_id":"music_5f1c8a2a_c0040","source_rev":1,"text":"可不是嘛！","status":"approved"}
-{"cue_id":"music_5f1c8a2a_c0041","source_rev":1,"text":"你们都知道，对不","status":"approved"}
+{"cue_id":"music_5f1c8a2a_c0040","source_rev":1,"text":"可不是嘛","status":"approved"}
+{"cue_id":"music_5f1c8a2a_c0041","source_rev":1,"text":"都知道吧","status":"approved"}
 {"cue_id":"music_5f1c8a2a_c0008","source_rev":1,"text":"哦我的主啊，","status":"approved"}
 {"cue_id":"music_5f1c8a2a_c0009","source_rev":1,"text":"那雨下得多大！","status":"approved"}
 {"cue_id":"music_5f1c8a2a_c0010","source_rev":1,"text":"足足下了四十天、四十夜。","status":"approved"}
@@ -1604,7 +1604,7 @@
 {"cue_id":"music_e0779562_c0055","source_rev":1,"text":"从第一天就跟我的黑鬼 妈的 随时都可能没命 你不知道","status":"approved"}
 {"cue_id":"music_e0779562_c0056","source_rev":1,"text":"有枪在手 事儿就升级 黑鬼 耶 老兄","status":"approved"}
 {"cue_id":"music_e0779562_c0057","source_rev":2,"text":"我在这他妈的圈子里就开始发疯，哥们，所有这些","status":"approved"}
-{"cue_id":"music_e0779562_c0058","source_rev":1,"text":"好像这些黑鬼真懂似的 孩子 他们懂 孩子 他们懂 孩子 他们懂","status":"approved"}
+{"cue_id":"music_e0779562_c0058","source_rev":1,"text":"好像这些黑鬼真懂，孩子，他们懂，孩子，他们懂，孩子，他们懂","status":"approved"}
 {"cue_id":"music_e0779562_c0059","source_rev":1,"text":"若是你一无所知 想明白的话 那就亲自体会","status":"approved"}
 {"cue_id":"music_e1bfe441_c0001","source_rev":1,"text":"别往前看，前面是暴风雨","status":"approved"}
 {"cue_id":"music_e1bfe441_c0002","source_rev":1,"text":"我们路上的又一个阻碍","status":"approved"}
@@ -1837,7 +1837,7 @@
 {"cue_id":"music_fa6fd24b_c0005","source_rev":2,"text":"是啊，你死了，又有人降生，但","status":"approved"}
 {"cue_id":"music_fa6fd24b_c0006","source_rev":2,"text":"至少我们能说——我们让数字不断涨，钞票越赚越多，","status":"approved"}
 {"cue_id":"music_fa6fd24b_c0007","source_rev":3,"text":"让那些——数字不断涨，钞票越赚越多，数字不断涨，赚到大把——钱。","status":"approved"}
-{"cue_id":"music_fa6fd24b_c0009","source_rev":2,"text":"数字不断涨，钞票越赚越多，数字不断涨——钞票越","status":"approved"}
+{"cue_id":"music_fa6fd24b_c0009","source_rev":2,"text":"数字涨，钞票多，数字涨，钞票越","status":"approved"}
 {"cue_id":"music_fa6fd24b_c0010","source_rev":2,"text":"赚越多，数字不断涨，钞票越赚越多。","status":"approved"}
 {"cue_id":"music_fa6fd24b_c0011","source_rev":1,"text":"我活得像灌了一整瓶轩尼诗。","status":"approved"}
 {"cue_id":"music_fa6fd24b_c0012","source_rev":1,"text":"我满嘴骚话 跟我的婊子和我的钱一样多","status":"approved"}

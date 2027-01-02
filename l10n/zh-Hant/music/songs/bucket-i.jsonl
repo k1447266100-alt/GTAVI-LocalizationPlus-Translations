@@ -278,7 +278,7 @@
 {"cue_id":"music_238b22e6_c0020","source_rev":1,"text":"她攀上那根鋼管，我愛上了一個脫衣舞娘。","status":"approved"}
 {"cue_id":"music_238b22e6_c0021","source_rev":1,"text":"她瘋玩着，表演着，表演着。","status":"approved"}
 {"cue_id":"music_238b22e6_c0022","source_rev":1,"text":"我哪兒也不去，姑娘，我要留下來。","status":"approved"}
-{"cue_id":"music_238b22e6_c0023","source_rev":3,"text":"我愛上了一個脫衣舞娘。","status":"approved"}
+{"cue_id":"music_238b22e6_c0023","source_rev":3,"text":"我愛上了脫衣舞娘","status":"approved"}
 {"cue_id":"music_238b22e6_c0078","source_rev":1,"text":"她是每個男人的夢想，她是上帝的賜予","status":"approved"}
 {"cue_id":"music_238b22e6_c0024","source_rev":3,"text":"人間的禮物。女人們也愛她們，這就是所謂的女人的魅力。","status":"approved"}
 {"cue_id":"music_238b22e6_c0025","source_rev":2,"text":"我愛所有脫衣舞娘，因爲她們都待我——熱情。","status":"approved"}
@@ -312,7 +312,7 @@
 {"cue_id":"music_238b22e6_c0049","source_rev":1,"text":"她瘋玩着，表演着，表演着。","status":"approved"}
 {"cue_id":"music_238b22e6_c0050","source_rev":1,"text":"我哪兒也不去，姑娘，我要留下來。","status":"approved"}
 {"cue_id":"music_238b22e6_c0051","source_rev":2,"text":"我愛上了一個脫衣舞娘。","status":"approved"}
-{"cue_id":"music_238b22e6_c0083","source_rev":1,"text":"她扭動着，轉着腰，轉着腰。","status":"approved"}
+{"cue_id":"music_238b22e6_c0083","source_rev":1,"text":"她扭着腰，扭着腰","status":"approved"}
 {"cue_id":"music_238b22e6_c0052","source_rev":1,"text":"她攀上那根鋼管，我愛上了一個脫衣舞娘。","status":"approved"}
 {"cue_id":"music_238b22e6_c0053","source_rev":1,"text":"她瘋玩着，表演着，表演着。","status":"approved"}
 {"cue_id":"music_238b22e6_c0054","source_rev":1,"text":"我哪兒也不去，姑娘，我要留下來。","status":"approved"}
@@ -1076,7 +1076,7 @@
 {"cue_id":"music_7ddd95eb_c0039","source_rev":1,"text":"你要是夠真 我就認你 黑鬼（夠真 黑鬼）","status":"approved"}
 {"cue_id":"music_7ddd95eb_c0040","source_rev":1,"text":"知道有些黑鬼釘鞋還落在球場上 黑鬼（在球場上）","status":"approved"}
 {"cue_id":"music_7ddd95eb_c0041","source_rev":2,"text":"忠義第一 我們就是靠這個根基混起來的","status":"approved"}
-{"cue_id":"music_7ddd95eb_c0053","source_rev":1,"text":"黑鬼（我們就這麼起來的 黑鬼）","status":"approved"}
+{"cue_id":"music_7ddd95eb_c0053","source_rev":1,"text":"黑鬼（我們就這麼起家）","status":"approved"}
 {"cue_id":"music_7ddd95eb_c0042","source_rev":1,"text":"要發生的就發生 我從不在乎 黑鬼（我從不在乎 老兄）","status":"approved"}
 {"cue_id":"music_7ddd95eb_c0043","source_rev":1,"text":"我被兄弟護着 從不怕 黑鬼（從不怕 老兄）","status":"approved"}
 {"cue_id":"music_7ddd95eb_c0044","source_rev":1,"text":"別以爲你或者你的小婊子能逃掉 黑鬼（能逃掉）","status":"approved"}
@@ -1462,8 +1462,8 @@
 {"cue_id":"music_cdc7d69f_c0031","source_rev":1,"text":"哇","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0062","source_rev":1,"text":"我只是個（好吧，你們這些怪胎，來吧）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0001","source_rev":1,"text":"我不過是個(獻給提女士)癡情種","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0104","source_rev":3,"text":"我只是個我只是個爲你的愛着迷的傻瓜，","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0131","source_rev":1,"text":"爲愛着迷（我只是個爲你的愛着迷的傻瓜，","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0104","source_rev":3,"text":"我只爲你癡狂","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0131","source_rev":1,"text":"爲愛癡（爲愛狂","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0132","source_rev":1,"text":"爲愛着迷，爲愛着迷，寶貝）","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0133","source_rev":1,"text":"我只是個爲你的愛着迷的傻瓜，","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0105","source_rev":2,"text":"爲愛着迷（我只是個爲你的愛着迷的傻瓜，","status":"approved"}
@@ -1546,8 +1546,8 @@
 {"cue_id":"music_d2c9bbfb_c0100","source_rev":1,"text":"我不過是個(獻給提女士)癡情種","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0101","source_rev":1,"text":"爲愛着迷，爲愛着迷，爲愛着迷，爲愛着迷","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0130","source_rev":1,"text":"我不過是個(獻給提女士)癡情種","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0140","source_rev":1,"text":"爲愛着迷，爲愛着迷，爲愛着迷，","status":"approved"}
-{"cue_id":"music_d2c9bbfb_c0141","source_rev":1,"text":"爲愛着迷（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0140","source_rev":1,"text":"爲愛癡，爲愛狂","status":"approved"}
+{"cue_id":"music_d2c9bbfb_c0141","source_rev":1,"text":"爲愛癡，爲愛狂","status":"approved"}
 {"cue_id":"music_d2c9bbfb_c0102","source_rev":2,"text":"寶貝）（我只是個爲你的愛着迷的傻瓜，爲愛着迷，爲愛着迷，寶貝）","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0001","source_rev":1,"text":"今夜我感受到它正隨空氣降臨","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0002","source_rev":1,"text":"哦 主啊","status":"approved"}
@@ -1577,7 +1577,7 @@
 {"cue_id":"music_d5b2b56f_c0030","source_rev":2,"text":"相遇也是最後一次相見","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0031","source_rev":1,"text":"但我明白你爲何保持沉默","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0032","source_rev":1,"text":"你騙不了我","status":"approved"}
-{"cue_id":"music_d5b2b56f_c0033","source_rev":1,"text":"這感覺你我都不陌生 / 傷痕雖未顯露","status":"approved"}
+{"cue_id":"music_d5b2b56f_c0033","source_rev":1,"text":"這感覺你我都懂，傷痕未顯","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0034","source_rev":2,"text":"痛楚卻在蔓延今夜我感受到它正隨空氣降臨","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0036","source_rev":1,"text":"哦 主啊...","status":"approved"}
 {"cue_id":"music_d5b2b56f_c0037","source_rev":1,"text":"我一直在等待這一刻","status":"approved"}
@@ -1906,7 +1906,7 @@
 {"cue_id":"music_ee4cc2ec_c0018","source_rev":3,"text":"我走遍天下，登上飛機飛往下一站。","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0048","source_rev":1,"text":"一落地不耽擱，事事順利。向多米尼加、特立尼達和多巴哥、","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0044","source_rev":2,"text":"安提瓜和巴布達、蘇里南、波多黎各、海地和格林納達","status":"approved"}
-{"cue_id":"music_ee4cc2ec_c0049","source_rev":1,"text":"問好，還有蘇丹、肯尼亞、圭亞那、烏干達，以及緬甸和盧旺達","status":"approved"}
+{"cue_id":"music_ee4cc2ec_c0049","source_rev":1,"text":"問候蘇丹、肯尼亞、圭亞那、烏干達、緬甸和盧旺達","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0050","source_rev":1,"text":"伯利茲、埃塞俄比亞，向馬達加斯加","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0024","source_rev":3,"text":"人問好，也向威爾士姑娘、蘇格蘭姑娘、各島上的姑娘問好","status":"approved"}
 {"cue_id":"music_ee4cc2ec_c0026","source_rev":3,"text":"還有瑞典人、俄羅斯人，澳大利亞、新西蘭，致敬保加利亞人，","status":"approved"}

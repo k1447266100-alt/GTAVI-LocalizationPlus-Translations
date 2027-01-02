@@ -25,9 +25,9 @@
 {"cue_id":"music_03939be8_c0020","source_rev":3,"text":"這就是夜店。","status":"approved"}
 {"cue_id":"music_03939be8_c0049","source_rev":1,"text":"夜店，夜店。","status":"approved"}
 {"cue_id":"music_03939be8_c0021","source_rev":3,"text":"這就是夜店。","status":"approved"}
-{"cue_id":"music_03939be8_c0050","source_rev":1,"text":"夜店，夜店。","status":"approved"}
+{"cue_id":"music_03939be8_c0050","source_rev":1,"text":"夜店夜店","status":"approved"}
 {"cue_id":"music_03939be8_c0022","source_rev":3,"text":"這就是夜店。","status":"approved"}
-{"cue_id":"music_03939be8_c0051","source_rev":1,"text":"夜店，夜店。","status":"approved"}
+{"cue_id":"music_03939be8_c0051","source_rev":1,"text":"夜店","status":"approved"}
 {"cue_id":"music_03939be8_c0023","source_rev":1,"text":"一，一。","status":"approved"}
 {"cue_id":"music_03939be8_c0024","source_rev":1,"text":"一，一。","status":"approved"}
 {"cue_id":"music_03939be8_c0025","source_rev":1,"text":"一。","status":"approved"}
@@ -1354,11 +1354,11 @@
 {"cue_id":"music_dd99ab5c_c0040","source_rev":1,"text":"今天——，今天是星期六——，今天是星期六——，嘿，","status":"approved"}
 {"cue_id":"music_dd99ab5c_c0041","source_rev":1,"text":"今天來跳舞——，嘿，今天來跳舞——，今天是星期六——，","status":"approved"}
 {"cue_id":"music_dd99ab5c_c0009","source_rev":2,"text":"嘿，今天來跳舞——，嘿，今天來跳舞——，今天是星期六——，嘿，來跳舞","status":"approved"}
-{"cue_id":"music_dd99ab5c_c0042","source_rev":1,"text":"今天——，嘿，今天來跳舞——，今天是星期六——，嘿，今天來跳舞——，","status":"approved"}
-{"cue_id":"music_dd99ab5c_c0043","source_rev":1,"text":"嘿，今天來跳舞——，今天是星期六——，嘿，今天來跳舞——，","status":"approved"}
+{"cue_id":"music_dd99ab5c_c0042","source_rev":1,"text":"今天，嘿，來跳舞，今天星期六，嘿，來跳舞","status":"approved"}
+{"cue_id":"music_dd99ab5c_c0043","source_rev":1,"text":"嘿，今天來跳舞，今天星期六，嘿，來跳舞","status":"approved"}
 {"cue_id":"music_dd99ab5c_c0044","source_rev":1,"text":"嘿，今天來跳舞——，今天是星期六——，嘿，","status":"approved"}
 {"cue_id":"music_dd99ab5c_c0045","source_rev":1,"text":"今天來跳舞——，嘿，今天來跳舞——，今天是星期六——，嘿，","status":"approved"}
-{"cue_id":"music_dd99ab5c_c0046","source_rev":1,"text":"今天來跳舞——，嘿，今天來跳舞——，今天是星期六——，嘿，","status":"approved"}
+{"cue_id":"music_dd99ab5c_c0046","source_rev":1,"text":"今天來跳舞，嘿，今天來跳舞，今天星期六，嘿","status":"approved"}
 {"cue_id":"music_dd99ab5c_c0047","source_rev":1,"text":"今天來跳舞——，嘿，今天來跳舞——，今天是星期六——，嘿，來跳舞","status":"approved"}
 {"cue_id":"music_dd99ab5c_c0013","source_rev":2,"text":"今天——，嘿，今天來跳舞——，今天是星期六——，","status":"approved"}
 {"cue_id":"music_dd99ab5c_c0035","source_rev":1,"text":"[純音樂]","status":"approved"}
@@ -1657,7 +1657,7 @@
 {"cue_id":"music_f57a71e9_c0059","source_rev":1,"text":"你幹了什麼？","status":"approved"}
 {"cue_id":"music_f57a71e9_c0060","source_rev":1,"text":"你到底幹了什麼？","status":"approved"}
 {"cue_id":"music_f57a71e9_c0017","source_rev":3,"text":"狠心女人，狠心女人，你這狠心女人，狠心女人","status":"approved"}
-{"cue_id":"music_f57a71e9_c0019","source_rev":3,"text":"如今悲傷讓你痛不欲生，","status":"approved"}
+{"cue_id":"music_f57a71e9_c0019","source_rev":3,"text":"如今你悲痛欲絕","status":"approved"}
 {"cue_id":"music_f57a71e9_c0061","source_rev":1,"text":"如今悲傷讓你痛不欲生，","status":"approved"}
 {"cue_id":"music_f57a71e9_c0020","source_rev":3,"text":"我卻和一個好女人逍遙快活，","status":"approved"}
 {"cue_id":"music_f57a71e9_c0021","source_rev":3,"text":"我正和一個好女人逍遙快活","status":"approved"}
@@ -1681,8 +1681,8 @@
 {"cue_id":"music_f57a71e9_c0070","source_rev":1,"text":"你幹了什麼？","status":"approved"}
 {"cue_id":"music_f57a71e9_c0071","source_rev":1,"text":"你幹了什麼？","status":"approved"}
 {"cue_id":"music_f57a71e9_c0033","source_rev":3,"text":"狠心女人，狠心女人，你這狠心女人，狠心女人，狠心女人","status":"approved"}
-{"cue_id":"music_f57a71e9_c0072","source_rev":1,"text":"如今想讓我回到你身邊，","status":"approved"}
-{"cue_id":"music_f57a71e9_c0073","source_rev":1,"text":"如今想讓我回到你身邊，","status":"approved"}
+{"cue_id":"music_f57a71e9_c0072","source_rev":1,"text":"如今你盼我回來","status":"approved"}
+{"cue_id":"music_f57a71e9_c0073","source_rev":1,"text":"如今你盼我回到身邊","status":"approved"}
 {"cue_id":"music_f57a71e9_c0036","source_rev":3,"text":"可我連朋友都不想跟你做，","status":"approved"}
 {"cue_id":"music_f57a71e9_c0037","source_rev":3,"text":"我連朋友都不想跟你做","status":"approved"}
 {"cue_id":"music_f57a71e9_c0038","source_rev":3,"text":"你幹了什麼？","status":"approved"}
