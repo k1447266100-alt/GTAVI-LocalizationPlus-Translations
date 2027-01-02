@@ -1063,6 +1063,7 @@
 {"cue_id":"music_cc4188da_c0003","audio_id":"cc4188da","start_ms":7920,"end_ms":10000,"source_language":"en","speaker":"","source_text":"You are the ultimate high","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0004","audio_id":"cc4188da","start_ms":11040,"end_ms":11520,"source_language":"en","speaker":"","source_text":"You know what","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0005","audio_id":"cc4188da","start_ms":11540,"end_ms":13090,"source_language":"en","speaker":"","source_text":"I'm saying, baby?","context":"Feenin' — JODECI","source_rev":1}
+{"cue_id":"music_cc4188da_c0058","audio_id":"cc4188da","start_ms":13100,"end_ms":15200,"source_language":"en","speaker":"","source_text":"Now check this out","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0006","audio_id":"cc4188da","start_ms":15830,"end_ms":19450,"source_language":"en","speaker":"","source_text":"Take my money","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0007","audio_id":"cc4188da","start_ms":19470,"end_ms":23062,"source_language":"en","speaker":"","source_text":"My house and my car's","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0008","audio_id":"cc4188da","start_ms":23070,"end_ms":27090,"source_language":"en","speaker":"","source_text":"For one hit of you","context":"Feenin' — JODECI","source_rev":1}
@@ -1076,7 +1077,7 @@
 {"cue_id":"music_cc4188da_c0016","audio_id":"cc4188da","start_ms":61460,"end_ms":63480,"source_language":"en","speaker":"","source_text":"You got me feenin'(Got me goin' crazy)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0017","audio_id":"cc4188da","start_ms":64640,"end_ms":68860,"source_language":"en","speaker":"","source_text":"I can't leave you alone","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0018","audio_id":"cc4188da","start_ms":70780,"end_ms":72700,"source_language":"en","speaker":"","source_text":"You got me feenin'","context":"Feenin' — JODECI","source_rev":1}
-{"cue_id":"music_cc4188da_c0019","audio_id":"cc4188da","start_ms":74940,"end_ms":78720,"source_language":"en","speaker":"","source_text":"Girl, I'm feenin' for you","context":"Feenin' — JODECI","source_rev":2}
+{"cue_id":"music_cc4188da_c0019","audio_id":"cc4188da","start_ms":74940,"end_ms":78720,"source_language":"en","speaker":"","source_text":"Girl, I'm feenin' for you","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0054","audio_id":"cc4188da","start_ms":80220,"end_ms":83780,"source_language":"en","speaker":"","source_text":"(Said, I'm feenin' for you)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0020","audio_id":"cc4188da","start_ms":84980,"end_ms":88000,"source_language":"en","speaker":"","source_text":"I don't have a mind","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0021","audio_id":"cc4188da","start_ms":88020,"end_ms":92252,"source_language":"en","speaker":"","source_text":"It's all blown on you, baby","context":"Feenin' — JODECI","source_rev":1}
@@ -1087,16 +1088,19 @@
 {"cue_id":"music_cc4188da_c0026","audio_id":"cc4188da","start_ms":105420,"end_ms":107500,"source_language":"en","speaker":"","source_text":"I need you near","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0027","audio_id":"cc4188da","start_ms":107515,"end_ms":111132,"source_language":"en","speaker":"","source_text":"And I just wanna make it through the night","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0028","audio_id":"cc4188da","start_ms":111140,"end_ms":113473,"source_language":"en","speaker":"","source_text":"So hold me tight, then girl","context":"Feenin' — JODECI","source_rev":1}
-{"cue_id":"music_cc4188da_c0029","audio_id":"cc4188da","start_ms":122020,"end_ms":125580,"source_language":"en","speaker":"","source_text":"You got me feenin'(Girl, you got everything","context":"Feenin' — JODECI","source_rev":2}
+{"cue_id":"music_cc4188da_c0029","audio_id":"cc4188da","start_ms":122020,"end_ms":125580,"source_language":"en","speaker":"","source_text":"You got me feenin'(Girl, you got everything","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0055","audio_id":"cc4188da","start_ms":125580,"end_ms":130080,"source_language":"en","speaker":"","source_text":"that I need)(Got everything that I need)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0030","audio_id":"cc4188da","start_ms":137810,"end_ms":140167,"source_language":"en","speaker":"","source_text":"You got me feenin'","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0031","audio_id":"cc4188da","start_ms":149100,"end_ms":151200,"source_language":"en","speaker":"","source_text":"Girl, I'm hooked on you","context":"Feenin' — JODECI","source_rev":1}
-{"cue_id":"music_cc4188da_c0032","audio_id":"cc4188da","start_ms":151200,"end_ms":153300,"source_language":"en","speaker":"","source_text":"(Nothing else around)","context":"Feenin' — JODECI","source_rev":1}
+{"cue_id":"music_cc4188da_c0059","audio_id":"cc4188da","start_ms":151200,"end_ms":155200,"source_language":"en","speaker":"","source_text":"Nothing else I'd rather do","context":"Feenin' — JODECI","source_rev":1}
+{"cue_id":"music_cc4188da_c0060","audio_id":"cc4188da","start_ms":155200,"end_ms":157700,"source_language":"en","speaker":"","source_text":"All of my money","context":"Feenin' — JODECI","source_rev":1}
+{"cue_id":"music_cc4188da_c0061","audio_id":"cc4188da","start_ms":157700,"end_ms":161400,"source_language":"en","speaker":"","source_text":"For a drop of your time","context":"Feenin' — JODECI","source_rev":1}
+{"cue_id":"music_cc4188da_c0062","audio_id":"cc4188da","start_ms":161400,"end_ms":163800,"source_language":"en","speaker":"","source_text":"Cause you're the girl without a doubt","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0033","audio_id":"cc4188da","start_ms":163800,"end_ms":166420,"source_language":"en","speaker":"","source_text":"Without a doubt (Honey, without a doubt)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0034","audio_id":"cc4188da","start_ms":166420,"end_ms":170380,"source_language":"en","speaker":"","source_text":"You got me strung out","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0035","audio_id":"cc4188da","start_ms":170380,"end_ms":173500,"source_language":"en","speaker":"","source_text":"And I need you more","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0056","audio_id":"cc4188da","start_ms":184180,"end_ms":189074,"source_language":"en","speaker":"","source_text":"You got me feenin'(","context":"Feenin' — JODECI","source_rev":1}
-{"cue_id":"music_cc4188da_c0036","audio_id":"cc4188da","start_ms":190580,"end_ms":193600,"source_language":"en","speaker":"","source_text":"You got me feenin')(You got me feenin', yes you do)","context":"Feenin' — JODECI","source_rev":2}
+{"cue_id":"music_cc4188da_c0036","audio_id":"cc4188da","start_ms":190580,"end_ms":193600,"source_language":"en","speaker":"","source_text":"You got me feenin')(You got me feenin', yes you do)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0037","audio_id":"cc4188da","start_ms":194800,"end_ms":197700,"source_language":"en","speaker":"","source_text":"I can't leave you alone","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0038","audio_id":"cc4188da","start_ms":200960,"end_ms":204290,"source_language":"en","speaker":"","source_text":"You got me feenin'(You got me goin' crazy, baby)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0039","audio_id":"cc4188da","start_ms":207280,"end_ms":210160,"source_language":"en","speaker":"","source_text":"You got me feenin'(You got me goin' crazy, baby)","context":"Feenin' — JODECI","source_rev":1}
@@ -1104,7 +1108,7 @@
 {"cue_id":"music_cc4188da_c0041","audio_id":"cc4188da","start_ms":216760,"end_ms":221400,"source_language":"en","speaker":"","source_text":"You got me feenin'(I said you got me feenin')","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0042","audio_id":"cc4188da","start_ms":225900,"end_ms":230050,"source_language":"en","speaker":"","source_text":"I can't leave you alone","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0043","audio_id":"cc4188da","start_ms":242440,"end_ms":246760,"source_language":"en","speaker":"","source_text":"I can't leave you alone","context":"Feenin' — JODECI","source_rev":1}
-{"cue_id":"music_cc4188da_c0044","audio_id":"cc4188da","start_ms":248240,"end_ms":251944,"source_language":"en","speaker":"","source_text":"You got me feenin'(I","context":"Feenin' — JODECI","source_rev":2}
+{"cue_id":"music_cc4188da_c0044","audio_id":"cc4188da","start_ms":248240,"end_ms":251944,"source_language":"en","speaker":"","source_text":"You got me feenin'(I","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0057","audio_id":"cc4188da","start_ms":251964,"end_ms":256240,"source_language":"en","speaker":"","source_text":"dunno what I have to do, no)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0045","audio_id":"cc4188da","start_ms":257900,"end_ms":261825,"source_language":"en","speaker":"","source_text":"I can't leave you alone(Anything)","context":"Feenin' — JODECI","source_rev":1}
 {"cue_id":"music_cc4188da_c0046","audio_id":"cc4188da","start_ms":264040,"end_ms":267680,"source_language":"en","speaker":"","source_text":"You got me feenin'","context":"Feenin' — JODECI","source_rev":1}

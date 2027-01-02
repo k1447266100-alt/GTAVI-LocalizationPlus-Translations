@@ -1063,6 +1063,7 @@
 {"cue_id":"music_cc4188da_c0003","source_rev":1,"text":"你是终极快感","status":"approved"}
 {"cue_id":"music_cc4188da_c0004","source_rev":1,"text":"你知道","status":"approved"}
 {"cue_id":"music_cc4188da_c0005","source_rev":1,"text":"我在说什么吗，宝贝？","status":"approved"}
+{"cue_id":"music_cc4188da_c0058","source_rev":1,"text":"现在听好了","status":"approved"}
 {"cue_id":"music_cc4188da_c0006","source_rev":1,"text":"拿走我的钱财","status":"approved"}
 {"cue_id":"music_cc4188da_c0007","source_rev":1,"text":"我的房子和车","status":"approved"}
 {"cue_id":"music_cc4188da_c0008","source_rev":1,"text":"只为尝上一口你的滋味","status":"approved"}
@@ -1076,7 +1077,7 @@
 {"cue_id":"music_cc4188da_c0016","source_rev":1,"text":"你让我渴望成狂（令我神魂颠倒）","status":"approved"}
 {"cue_id":"music_cc4188da_c0017","source_rev":1,"text":"我无法离开你身旁","status":"approved"}
 {"cue_id":"music_cc4188da_c0018","source_rev":1,"text":"你让我渴望成狂","status":"approved"}
-{"cue_id":"music_cc4188da_c0019","source_rev":2,"text":"为你痴狂（我","status":"approved"}
+{"cue_id":"music_cc4188da_c0019","source_rev":1,"text":"为你痴狂（我","status":"approved"}
 {"cue_id":"music_cc4188da_c0054","source_rev":1,"text":"说为你痴狂）","status":"approved"}
 {"cue_id":"music_cc4188da_c0020","source_rev":1,"text":"理智早已消散","status":"approved"}
 {"cue_id":"music_cc4188da_c0021","source_rev":1,"text":"全被你占据 宝贝","status":"approved"}
@@ -1087,16 +1088,19 @@
 {"cue_id":"music_cc4188da_c0026","source_rev":1,"text":"需要你靠近","status":"approved"}
 {"cue_id":"music_cc4188da_c0027","source_rev":1,"text":"只想熬过这漫漫长夜","status":"approved"}
 {"cue_id":"music_cc4188da_c0028","source_rev":1,"text":"所以抱紧我吧，姑娘","status":"approved"}
-{"cue_id":"music_cc4188da_c0029","source_rev":2,"text":"你让我渴望成狂（你拥有我","status":"approved"}
+{"cue_id":"music_cc4188da_c0029","source_rev":1,"text":"你让我渴望成狂（你拥有我","status":"approved"}
 {"cue_id":"music_cc4188da_c0055","source_rev":1,"text":"渴求的一切）（拥有我渴求的一切）","status":"approved"}
 {"cue_id":"music_cc4188da_c0030","source_rev":1,"text":"你让我渴望成狂","status":"approved"}
 {"cue_id":"music_cc4188da_c0031","source_rev":1,"text":"姑娘，我对你上瘾了。","status":"approved"}
-{"cue_id":"music_cc4188da_c0032","source_rev":1,"text":"（周围没有别的）","status":"approved"}
+{"cue_id":"music_cc4188da_c0059","source_rev":1,"text":"我别无他求，只想做这件事","status":"approved"}
+{"cue_id":"music_cc4188da_c0060","source_rev":1,"text":"我所有的钱","status":"approved"}
+{"cue_id":"music_cc4188da_c0061","source_rev":1,"text":"只为换你片刻时光","status":"approved"}
+{"cue_id":"music_cc4188da_c0062","source_rev":1,"text":"因为你无疑就是那个女孩","status":"approved"}
 {"cue_id":"music_cc4188da_c0033","source_rev":1,"text":"毫无疑问。（亲爱的，毫无疑问。）","status":"approved"}
 {"cue_id":"music_cc4188da_c0034","source_rev":1,"text":"你让我神魂颠倒","status":"approved"}
 {"cue_id":"music_cc4188da_c0035","source_rev":1,"text":"而我更需要你","status":"approved"}
 {"cue_id":"music_cc4188da_c0056","source_rev":1,"text":"你让我渴望成狂","status":"approved"}
-{"cue_id":"music_cc4188da_c0036","source_rev":2,"text":"（你让我渴望成狂）（你让我渴望成狂，的确如此）","status":"approved"}
+{"cue_id":"music_cc4188da_c0036","source_rev":1,"text":"（你让我渴望成狂）（你让我渴望成狂，的确如此）","status":"approved"}
 {"cue_id":"music_cc4188da_c0037","source_rev":1,"text":"我无法离开你身旁","status":"approved"}
 {"cue_id":"music_cc4188da_c0038","source_rev":1,"text":"你让我渴望成狂（令我神魂颠倒 宝贝）","status":"approved"}
 {"cue_id":"music_cc4188da_c0039","source_rev":1,"text":"你让我渴望成狂（令我神魂颠倒 宝贝）","status":"approved"}
@@ -1104,7 +1108,7 @@
 {"cue_id":"music_cc4188da_c0041","source_rev":1,"text":"你让我渴望成狂（我说你让我渴望成狂）","status":"approved"}
 {"cue_id":"music_cc4188da_c0042","source_rev":1,"text":"我无法离开你身旁","status":"approved"}
 {"cue_id":"music_cc4188da_c0043","source_rev":1,"text":"我无法离开你身旁","status":"approved"}
-{"cue_id":"music_cc4188da_c0044","source_rev":2,"text":"你让我渴望","status":"approved"}
+{"cue_id":"music_cc4188da_c0044","source_rev":1,"text":"你让我渴望","status":"approved"}
 {"cue_id":"music_cc4188da_c0057","source_rev":1,"text":"成狂（不知该如何是好）","status":"approved"}
 {"cue_id":"music_cc4188da_c0045","source_rev":1,"text":"我无法离开你身旁（什么都行）","status":"approved"}
 {"cue_id":"music_cc4188da_c0046","source_rev":1,"text":"你让我渴望成狂","status":"approved"}

@@ -139,10 +139,10 @@
 {"cue_id":"music_14481456_c0035","source_rev":1,"text":"让我碰一下 不知道是谁把他们吹捧得这么飘","status":"approved"}
 {"cue_id":"music_14481456_c0036","source_rev":2,"text":"你知道你好看得够劲","status":"approved"}
 {"cue_id":"music_1529e094_c0001","source_rev":1,"text":"你好，我是塞莉亚·克鲁兹，我和怀克里夫一起庆祝狂欢节","status":"approved"}
-{"cue_id":"music_1529e094_c0002","source_rev":2,"text":"Azúcar！关塔那美拉，乡间姑娘，","status":"approved"}
-{"cue_id":"music_1529e094_c0003","source_rev":2,"text":"关塔那美拉","status":"approved"}
-{"cue_id":"music_1529e094_c0004","source_rev":3,"text":"关塔那美拉，乡间","status":"approved"}
-{"cue_id":"music_1529e094_c0005","source_rev":3,"text":"姑娘，关塔那美拉，我是个真诚的人","status":"approved"}
+{"cue_id":"music_1529e094_c0002","source_rev":1,"text":"Azúcar！关塔那美拉，乡间姑娘，","status":"approved"}
+{"cue_id":"music_1529e094_c0003","source_rev":1,"text":"关塔那美拉","status":"approved"}
+{"cue_id":"music_1529e094_c0004","source_rev":1,"text":"关塔那美拉，乡间","status":"approved"}
+{"cue_id":"music_1529e094_c0005","source_rev":1,"text":"姑娘，关塔那美拉，我是个真诚的人","status":"approved"}
 {"cue_id":"music_1529e094_c0006","source_rev":1,"text":"无论我来自哪里","status":"approved"}
 {"cue_id":"music_1529e094_c0007","source_rev":1,"text":"到来","status":"approved"}
 {"cue_id":"music_1529e094_c0008","source_rev":1,"text":"来吧！西班牙哈莱姆","status":"approved"}
@@ -155,19 +155,23 @@
 {"cue_id":"music_1529e094_c0015","source_rev":1,"text":"哟，在海地眺望古巴时，我写下了这首歌","status":"approved"}
 {"cue_id":"music_1529e094_c0016","source_rev":1,"text":"我问她叫什么名字，她说关塔那美拉","status":"approved"}
 {"cue_id":"music_1529e094_c0017","source_rev":1,"text":"让我想起叔叔生前常放的拉丁老歌，那张老","status":"approved"}
-{"cue_id":"music_1529e094_c0018","source_rev":2,"text":"四十五转唱片。","status":"approved"}
+{"cue_id":"music_1529e094_c0018","source_rev":1,"text":"四十五转唱片。","status":"approved"}
 {"cue_id":"music_1529e094_c0057","source_rev":1,"text":"她从小姑娘长成了一个如处女般的女人，","status":"approved"}
-{"cue_id":"music_1529e094_c0019","source_rev":2,"text":"所以她只和非凡的男人交欢","status":"approved"}
+{"cue_id":"music_1529e094_c0019","source_rev":1,"text":"所以她只和非凡的男人交欢","status":"approved"}
 {"cue_id":"music_1529e094_c0020","source_rev":1,"text":"看看那身段，像毛毛虫一样蠕动，像蝴蝶一样飞翔","status":"approved"}
 {"cue_id":"music_1529e094_c0021","source_rev":1,"text":"让你的灵魂感受那光芒","status":"approved"}
 {"cue_id":"music_1529e094_c0022","source_rev":1,"text":"哥特女人，不，更像是太空入侵者","status":"approved"}
 {"cue_id":"music_1529e094_c0023","source_rev":1,"text":"要是你叫春丽，咱们可就在玩《街头霸王》","status":"approved"}
-{"cue_id":"music_1529e094_c0024","source_rev":2,"text":"一美分换你的心事，五美分换个吻，","status":"approved"}
-{"cue_id":"music_1529e094_c0025","source_rev":2,"text":"十美分换一句你爱我","status":"approved"}
+{"cue_id":"music_1529e094_c0024","source_rev":1,"text":"一美分换你的心事，五美分换个吻，","status":"approved"}
+{"cue_id":"music_1529e094_c0025","source_rev":1,"text":"十美分换一句你爱我","status":"approved"}
 {"cue_id":"music_1529e094_c0026","source_rev":1,"text":"嘿哟，我站在吧台旁叼着一根古巴雪茄","status":"approved"}
 {"cue_id":"music_1529e094_c0027","source_rev":1,"text":"哟，我觉得她从远处盯着我看","status":"approved"}
+{"cue_id":"music_1529e094_c0062","source_rev":1,"text":"我是个真诚的女人","status":"approved"}
 {"cue_id":"music_1529e094_c0028","source_rev":1,"text":"你会说英语吗？","status":"approved"}
-{"cue_id":"music_1529e094_c0029","source_rev":1,"text":"我能请你喝一杯吗？","status":"approved"}
+{"cue_id":"music_1529e094_c0063","source_rev":1,"text":"棕榈树生长的地方","status":"approved"}
+{"cue_id":"music_1529e094_c0064","source_rev":1,"text":"我能请你喝一杯吗？","status":"approved"}
+{"cue_id":"music_1529e094_c0065","source_rev":1,"text":"我是个真诚的女人","status":"approved"}
+{"cue_id":"music_1529e094_c0066","source_rev":1,"text":"棕榈树生长的地方","status":"approved"}
 {"cue_id":"music_1529e094_c0030","source_rev":1,"text":"在我死去之前，我要","status":"approved"}
 {"cue_id":"music_1529e094_c0031","source_rev":1,"text":"唱出心底的诗句","status":"approved"}
 {"cue_id":"music_1529e094_c0032","source_rev":1,"text":"我爱你，妈妈，我爱你","status":"approved"}
@@ -175,27 +179,27 @@
 {"cue_id":"music_1529e094_c0034","source_rev":1,"text":"嘿哟，我站在吧台旁叼着一根古巴雪茄，关塔那美拉！","status":"approved"}
 {"cue_id":"music_1529e094_c0035","source_rev":1,"text":"嘿哟，约翰·福特，她从远处盯着我看，关塔那美拉！","status":"approved"}
 {"cue_id":"music_1529e094_c0036","source_rev":1,"text":"乡间姑娘，关塔那美拉","status":"approved"}
-{"cue_id":"music_1529e094_c0037","source_rev":2,"text":"她是西班牙哈莱姆的玫瑰，辣妹，恕我直言，她","status":"approved"}
-{"cue_id":"music_1529e094_c0038","source_rev":2,"text":"犯错的速度比她上床还快，","status":"approved"}
+{"cue_id":"music_1529e094_c0037","source_rev":1,"text":"她是西班牙哈莱姆的玫瑰，辣妹，恕我直言，她","status":"approved"}
+{"cue_id":"music_1529e094_c0038","source_rev":1,"text":"犯错的速度比她上床还快，","status":"approved"}
 {"cue_id":"music_1529e094_c0058","source_rev":1,"text":"却天生聪慧黑色维纳斯般的女神 嫉妒的黑鬼","status":"approved"}
-{"cue_id":"music_1529e094_c0039","source_rev":2,"text":"火冒三丈 因为得不到我们之间，毫无","status":"approved"}
-{"cue_id":"music_1529e094_c0040","source_rev":3,"text":"教训，光滑的肤色，词汇表在列克星敦","status":"approved"}
+{"cue_id":"music_1529e094_c0039","source_rev":1,"text":"火冒三丈 因为得不到我们之间，毫无","status":"approved"}
+{"cue_id":"music_1529e094_c0040","source_rev":1,"text":"教训，光滑的肤色，词汇表在列克星敦","status":"approved"}
 {"cue_id":"music_1529e094_c0042","source_rev":1,"text":"父母来自古巴，还混着墨西哥血统，甜美无比","status":"approved"}
-{"cue_id":"music_1529e094_c0043","source_rev":3,"text":"硬币落在她脚边，她喜欢莫瓦多，扭动臀部像","status":"approved"}
+{"cue_id":"music_1529e094_c0043","source_rev":1,"text":"硬币落在她脚边，她喜欢莫瓦多，扭动臀部像","status":"approved"}
 {"cue_id":"music_1529e094_c0059","source_rev":1,"text":"德尔加多让从格朗兹到阿波罗","status":"approved"}
-{"cue_id":"music_1529e094_c0044","source_rev":3,"text":"剧院等地的穷黑鬼都败下阵来","status":"approved"}
-{"cue_id":"music_1529e094_c0046","source_rev":3,"text":"她出了个意外到了邓普森，","status":"approved"}
+{"cue_id":"music_1529e094_c0044","source_rev":1,"text":"剧院等地的穷黑鬼都败下阵来","status":"approved"}
+{"cue_id":"music_1529e094_c0046","source_rev":1,"text":"她出了个意外到了邓普森，","status":"approved"}
 {"cue_id":"music_1529e094_c0060","source_rev":1,"text":"耐心地等着那些商人来，故意很晚才打电话，连政客都","status":"approved"}
 {"cue_id":"music_1529e094_c0047","source_rev":1,"text":"紧张了还计划打入街头的秘密情报网","status":"approved"}
-{"cue_id":"music_1529e094_c0048","source_rev":2,"text":"这温柔的花朵，生育力就是力量，甜美的形象，维纳斯","status":"approved"}
-{"cue_id":"music_1529e094_c0049","source_rev":2,"text":"捕蝇草，首席女伶，命里有时终须有，她把金钱变成了女金主","status":"approved"}
+{"cue_id":"music_1529e094_c0048","source_rev":1,"text":"这温柔的花朵，生育力就是力量，甜美的形象，维纳斯","status":"approved"}
+{"cue_id":"music_1529e094_c0049","source_rev":1,"text":"捕蝇草，首席女伶，命里有时终须有，她把金钱变成了女金主","status":"approved"}
 {"cue_id":"music_1529e094_c0050","source_rev":1,"text":"嘿哟，我站在吧台旁叼着一根古巴雪茄","status":"approved"}
 {"cue_id":"music_1529e094_c0051","source_rev":1,"text":"我觉得她从远处盯着我看","status":"approved"}
 {"cue_id":"music_1529e094_c0052","source_rev":1,"text":"乡间姑娘，关塔那美拉","status":"approved"}
-{"cue_id":"music_1529e094_c0053","source_rev":2,"text":"那样的男孩？","status":"approved"}
+{"cue_id":"music_1529e094_c0053","source_rev":1,"text":"那样的男孩？","status":"approved"}
 {"cue_id":"music_1529e094_c0061","source_rev":1,"text":"他杀了自己的兄弟？","status":"approved"}
 {"cue_id":"music_1529e094_c0054","source_rev":1,"text":"那样的一个男孩？","status":"approved"}
-{"cue_id":"music_1529e094_c0055","source_rev":2,"text":"他杀了自己的兄弟，向纽约市、向新泽西、泽西欢唱上","status":"approved"}
+{"cue_id":"music_1529e094_c0055","source_rev":1,"text":"他杀了自己的兄弟，向纽约市、向新泽西、泽西欢唱上","status":"approved"}
 {"cue_id":"music_1b4e281e_c0001","source_rev":1,"text":"祝贺你啊 看来你很容易就移情别恋了","status":"approved"}
 {"cue_id":"music_1b4e281e_c0002","source_rev":1,"text":"不出几周就觅得新一任女友","status":"approved"}
 {"cue_id":"music_1b4e281e_c0003","source_rev":1,"text":"还记得你曾承诺要把世界都献给我吗","status":"approved"}
